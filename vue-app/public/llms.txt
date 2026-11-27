@@ -4,7 +4,7 @@
 Website: [centurymanufacture.com](https://centurymanufacture.com)
 Phone: +86 15633632668
 Email: info@centurymanufacture.com
-Languages: [English](https://centurymanufacture.com/), [Spanish](https://centurymanufacture.com/es/), [Arabic](https://centurymanufacture.com/ar/), [German](https://centurymanufacture.com/de/), [Portuguese](https://centurymanufacture.com/pt/), [Russian](https://centurymanufacture.com/ru/)
+Languages: [English](https://centurymanufacture.com/), [Spanish](https://centurymanufacture.com/es/), [Arabic](https://centurymanufacture.com/ar/), [German](https://centurymanufacture.com/de/), [Portuguese](https://centurymanufacture.com/pt/), [Russian](https://centurymanufacture.com/ru/), [简体中文](https://centurymanufacture.com/zh/), [Tiếng Việt](https://centurymanufacture.com/vi/), [ไทย](https://centurymanufacture.com/th/), [Bahasa Indonesia](https://centurymanufacture.com/id/), [Bahasa Melayu](https://centurymanufacture.com/ms/)
 
 ## Pages
 - [Home](https://centurymanufacture.com/)
@@ -101,6 +101,22 @@ Languages: [English](https://centurymanufacture.com/), [Spanish](https://century
 - [Жгут для шин](https://centurymanufacture.com/ru/products/tyre-seal-string/)
 - [Заплата для шин](https://centurymanufacture.com/ru/products/tyre-patch/)
 - [Грибок-заплата комбинированный](https://centurymanufacture.com/ru/products/mushroom-patch-plug/)
+
+## Kategori (Bahasa Indonesia)
+- [Beban Penyeimbang Roda](https://centurymanufacture.com/id/products/wheel-balancing-weights/)
+- [Pentil Ban](https://centurymanufacture.com/id/products/tyre-valves/)
+- [TPMS](https://centurymanufacture.com/id/products/tpms/)
+- [Tali Penyegel Ban](https://centurymanufacture.com/id/products/tyre-seal-string/)
+- [Tambalan Ban](https://centurymanufacture.com/id/products/tyre-patch/)
+- [Plug Tambalan Jamur](https://centurymanufacture.com/id/products/mushroom-patch-plug/)
+
+## Kategori (Bahasa Melayu)
+- [Pemberat Pengimbang Roda](https://centurymanufacture.com/ms/products/wheel-balancing-weights/)
+- [Injap Tayar](https://centurymanufacture.com/ms/products/tyre-valves/)
+- [TPMS](https://centurymanufacture.com/ms/products/tpms/)
+- [Tali Pengedap Tayar](https://centurymanufacture.com/ms/products/tyre-seal-string/)
+- [Tampalan Tayar](https://centurymanufacture.com/ms/products/tyre-patch/)
+- [Palam Tampalan Cendawan](https://centurymanufacture.com/ms/products/mushroom-patch-plug/)
 
 ## Subcategories & Products
 - [Wheel Balancing Weights](https://centurymanufacture.com/products/wheel-balancing-weights/)
@@ -418,6 +434,9 @@ Languages: [English](https://centurymanufacture.com/), [Spanish](https://century
     - [EU-Style Mushroom Plug with PLYs](https://centurymanufacture.com/products/mushroom-patch-plug/eu-style-mushroom-plug-with-plys/)
 
 ## News & Guides
+- [EPDM vs Natural Rubber Tyre Valves: Which Lasts Longer?](https://centurymanufacture.com/news/epdm-vs-natural-rubber-tyre-valves/): EPDM vs natural rubber tyre valves compared: ozone, UV, heat and sealing performance, and how the material affects the life of TR412, TR413, TR414 and TR415 rubber valves.
+- [Tyre Patch vs Mushroom Plug: Which Repair Should You Choose?](https://centurymanufacture.com/news/patch-vs-mushroom-plug/): Tyre patch or mushroom plug? Both give a permanent repair, but they suit different punctures. A plain-language guide for drivers and workshop technicians on picking the right tyre repair - and what to ask before you pay.
+- [Fe (Steel) Wheel Weights Guide: Sizes, Finishes & Buying Tips](https://centurymanufacture.com/news/fe-wheel-weights/): Fe (steel) wheel weights explained: how the Fe 10 metal and Fe 5 metal models read, what sizes are available from 5g to 60g plus 1/4oz OZ series, galvanized, gray and black coated finishes, and how to buy steel adhesive and clip-on weights in bulk.
 - [V3-20-4 Valve Stem: Sizes, Fitment & Truck/Bus Buying Guide](https://centurymanufacture.com/news/v3-20-4-valve-stem/): V3-20-4 valve stem explained: the 27° bent brass clamp-in valve for truck and bus tubeless steel rims, A=25mm, B=60mm, Φ16 × 90mm, the Φ9.7mm (.390") rim hole, the TPMS version, fitment, installation and bulk buying.
 - [TR161 Valve Stems: Sizes, Fitment & Metal Bolt-In Buying Guide](https://centurymanufacture.com/news/tr161-valve-stem/): TR161 valve stems explained: metal bolt-in (clamp-in) construction equivalent to VAMD161, Φ16 × 34.5mm, the Φ11.5mm (.453") rim hole, fitment for motorcycles, ATVs, mowers and trailers, and how to choose and buy them in bulk.
 - [Tyre Patches Wholesale: Sizes, Packing & What to Stock](https://centurymanufacture.com/news/tyre-patches-wholesale/): Tyre patches wholesale buying guide: how patches are sized, what box and pack quantities to buy, US vs EU styles, private label and how to build a profitable patch assortment.
@@ -431,6 +450,7 @@ Languages: [English](https://centurymanufacture.com/), [Spanish](https://century
 - [Tyre Repair Supplies Wholesale: Patches, Plugs & Seal Strings](https://centurymanufacture.com/news/tyre-repair-supplies-wholesale/): How distributors build a tyre repair supplies range: patches, mushroom plugs and seal strings, US vs EU styles, private label and consolidated containers.
 - [Middle East Auto Parts Market: Size, Dubai Hub & Product Guide](https://centurymanufacture.com/news/middle-east-auto-parts-market/): Middle East auto parts market size, why Dubai is the re-export hub, which tyre service products survive the heat, and how to source factory-direct.
 - [Commercial Truck Valve Factory in China: Sourcing Guide for Importers](https://centurymanufacture.com/news/commercial-truck-valve-factory-china/): What a commercial truck valve factory in China should offer: V3-20, TR570 and 58MS brass valve series, factory vetting checklist, OEM options and consolidated shipping.
+- [Large Bore Valve Manufacturers in China: TRJ650, TR1175A & Agricultural Valve Wholesale](https://centurymanufacture.com/news/large-bore-valve-manufacturers-china/): A sourcing guide to large bore valve manufacturers in China: TRJ650, TR1175A and TRJ series agricultural & off-road valves, wholesale, OEM and how to vet a factory.
 - [Truck Wheel Weights: Clip-On & Adhesive Weights from 5g to 500g](https://centurymanufacture.com/news/truck-wheel-weights/): Truck wheel weights explained: why heavy-duty wheels need clip-on weights up to 500g, when adhesive works on truck alloys, size series and lead regulation notes.
 - [Tyre Valve Cores Explained: Types, Torque & Replacement](https://centurymanufacture.com/news/tyre-valve-cores/): What a tyre valve core does, how 9002# and 7002# cores differ, tightening torque, leak diagnosis and why workshops replace cores at every tyre service.
 - [Tyre Valve Caps: Plastic vs Metal & Why Missing Caps Cause Leaks](https://centurymanufacture.com/news/tyre-valve-caps/): Tyre valve caps are a dust seal and a backup air seal. Types, TPMS cap notes, and why fleets replace caps in bulk instead of reusing them.
@@ -455,12 +475,12 @@ Languages: [English](https://centurymanufacture.com/), [Spanish](https://century
 - [Mushroom Patch Plug vs Seal String: Which Repair Is Best?](https://centurymanufacture.com/news/mushroom-plug-vs-seal-string/): Mushroom patch plug vs seal string compared: permanent versus temporary repair, when to use each, and how to combine them safely.
 
 ## Topics
-- [Wheel Weights (14 articles)](https://centurymanufacture.com/news/tag/wheel-weights/)
-- [Product Guide (12 articles)](https://centurymanufacture.com/news/tag/product-guide/)
-- [Industry Guide (11 articles)](https://centurymanufacture.com/news/tag/industry-guide/)
-- [Tyre Valves (8 articles)](https://centurymanufacture.com/news/tag/tyre-valves/)
-- [Repairs (6 articles)](https://centurymanufacture.com/news/tag/repairs/)
-- [Tyre Patch (5 articles)](https://centurymanufacture.com/news/tag/tyre-patch/)
+- [Wheel Weights (15 articles)](https://centurymanufacture.com/news/tag/wheel-weights/)
+- [Product Guide (14 articles)](https://centurymanufacture.com/news/tag/product-guide/)
+- [Industry Guide (12 articles)](https://centurymanufacture.com/news/tag/industry-guide/)
+- [Tyre Valves (10 articles)](https://centurymanufacture.com/news/tag/tyre-valves/)
+- [Repairs (7 articles)](https://centurymanufacture.com/news/tag/repairs/)
+- [Tyre Patch (6 articles)](https://centurymanufacture.com/news/tag/tyre-patch/)
 - [Comparison (4 articles)](https://centurymanufacture.com/news/tag/comparison/)
 - [Maintenance (2 articles)](https://centurymanufacture.com/news/tag/maintenance/)
 - [TPMS (2 articles)](https://centurymanufacture.com/news/tag/tpms/)

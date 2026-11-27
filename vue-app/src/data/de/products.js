@@ -752,6 +752,13 @@ export default {
     keywords: "Ventil TR48E, Ventilschaft TR48E, farbiger Ventilschaft, anodisiertes Ventil, Schraubventil, Tuning-Ventil, PKW-Ventil",
     seoTitle: "Farbiger Ventilschaft TR48E | Anodisiert, Schraubbefestigung, PKW",
   },
+  'tr161-valve-stem': {
+    name: "TR161 Ventilschaft",
+    tagline: "Verchromter Metall-Klemmventilschaft TR161 / VAMD161, Φ16 × 34.5mm, für Φ11.5mm (.453\") Felgenbohrungen an Motorrädern, ATVs, Scootern und schlauchlosen Rädern.",
+    desc: "Der TR161 Ventilschaft (entspricht VAMD161) ist ein verchromter Metall-Klemmventilschaft für schlauchlose Räder mit Φ11.5mm (.453\") Felgenbohrung. Mit Φ16 × 34.5mm wird er mit Dichtung HG2, Unterlegscheibe RW12 und Mutter NH2 für einen festen, dichten Sitz befestigt. Ventileinsatz und GT-Kappe sind enthalten.",
+    keywords: "TR161 Ventilschaft, VAMD161, Metallventilschaft, Klemmventilschaft, Motorradventilschaft, ATV-Ventilschaft, 11.5mm Felgenbohrung",
+    seoTitle: "TR161 Ventilschaft | Verchromter Klemmtyp, Φ16×34.5, Φ11.5-Bohrung",
+  },
   'pvr30-motorcycle-valve': {
     name: "Motorradventil PVR30",
     tagline: "Kompaktes, um 90° gebogenes schlauchloses Ventil PVR30 für Motorräder und Roller, einfaches Aufpumpen bei Felgen mit wenig Platz.",

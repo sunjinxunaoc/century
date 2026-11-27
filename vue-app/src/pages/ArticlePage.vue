@@ -6,11 +6,13 @@ import { findArticle, getHubTags, getTagName, tagSlug } from '../data/localize'
 import BreadcrumbNav from '../components/BreadcrumbNav.vue'
 import CtaSection from '../components/CtaSection.vue'
 import { useI18n, absoluteUrl } from '../i18n'
+import WeightConverter from '../components/WeightConverter.vue'
 
 const route = useRoute()
 const { t, locale, p } = useI18n()
 
 const article = computed(() => findArticle(route.params.slug, locale.value))
+const coverUsesNativeRatio = computed(() => article.value?.slug === 'epdm-vs-natural-rubber-tyre-valves')
 
 // Product page each article's cover image links to
 const productLinks = {
@@ -144,11 +146,13 @@ useHead(() => {
 
         <div class="rounded-lg overflow-hidden shadow-card mb-10">
           <RouterLink v-if="coverLink" :to="coverLink" :aria-label="t('home.hero.shopBanner', { name: article.imgAlt })" class="block group relative">
-            <img :src="article.img" :alt="article.imgAlt" width="1600" height="686" fetchpriority="high" decoding="async" class="w-full aspect-[21/9] object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+            <img :src="article.img" :alt="article.imgAlt" :width="coverUsesNativeRatio ? 1672 : 1600" :height="coverUsesNativeRatio ? 941 : 686" fetchpriority="high" decoding="async" class="w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" :class="coverUsesNativeRatio ? 'aspect-video' : 'aspect-[21/9]'">
             <span class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 bg-[#FF6B00] text-white text-sm font-medium px-4 py-2 rounded-md shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">{{ t('common.shopProducts') }} &rarr;</span>
           </RouterLink>
-          <img v-else :src="article.img" :alt="article.imgAlt" width="1600" height="686" fetchpriority="high" decoding="async" class="w-full aspect-[21/9] object-cover">
+          <img v-else :src="article.img" :alt="article.imgAlt" :width="coverUsesNativeRatio ? 1672 : 1600" :height="coverUsesNativeRatio ? 941 : 686" fetchpriority="high" decoding="async" class="w-full object-cover" :class="coverUsesNativeRatio ? 'aspect-video' : 'aspect-[21/9]'">
         </div>
+
+        <WeightConverter v-if="route.params.slug === 'wheel-weight-conversion-chart'" class="mb-8" />
 
         <div class="article-content" v-html="article.content"></div>
 

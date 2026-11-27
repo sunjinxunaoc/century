@@ -18,7 +18,8 @@ function truncateBytes(str, maxBytes) {
 
 export function buildInquiryMarkdown(data) {
   const isCatalog = data.type === 'catalog'
-  const title = isCatalog ? '新报价请求' : '新询盘'
+  const isChat = data.type === 'chat'
+  const title = isCatalog ? '新报价请求' : isChat ? '新在线聊天留言' : '新询盘'
   const lines = [`## 🔔 ${title}（centurymanufacture.com）`]
   const add = (label, value) => {
     const v = value == null ? '' : String(value).trim()

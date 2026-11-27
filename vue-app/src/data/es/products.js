@@ -752,6 +752,13 @@ export default {
     keywords: "válvula TR48E, vástago de válvula TR48E, vástago de válvula de color, válvula anodizada, válvula de apriete, válvula de tuning, válvula de turismo",
     seoTitle: "Vástago de válvula de color TR48E | Anodizado de apriete, turismo",
   },
+  'tr161-valve-stem': {
+    name: "Vástago de válvula TR161",
+    tagline: "Vástago de válvula metálico de apriete cromado TR161 / VAMD161, Φ16 × 34.5mm, para orificios de llanta Φ11.5mm (.453\") en motocicletas, ATV, scooters y ruedas tubeless.",
+    desc: "El vástago TR161 (equivalente VAMD161) es un vástago metálico cromado de apriete para ruedas tubeless con orificio Φ11.5mm (.453\"). Mide Φ16 × 34.5mm y se fija con junta HG2, arandela RW12 y tuerca NH2 para un ajuste rígido y estanco. Incluye núcleo y tapón GT, y es una opción popular para motocicletas, ATV, scooters, cortacéspedes, karts y remolques.",
+    keywords: "vástago TR161, vástagos TR161, VAMD161, vástago metálico, vástago de apriete, vástago para motocicleta, vástago para ATV, orificio de llanta 11.5mm",
+    seoTitle: "Vástago de Válvula TR161 | Apriete Cromado, Φ16×34.5, Orificio Φ11.5",
+  },
   'pvr30-motorcycle-valve': {
     name: "Válvula de motocicleta PVR30",
     tagline: "Válvula sin cámara compacta curvada a 90° PVR30 para motocicletas y scooters, fácil inflado en llantas de espacio reducido.",

@@ -752,6 +752,13 @@ export default {
     keywords: "válvula TR48E, haste de válvula TR48E, haste de válvula de cor, válvula anodizada, válvula de fixação, válvula de tuning, válvula de carro de passeio",
     seoTitle: "Haste de válvula de cor TR48E | Anodizada de fixação, carro de passeio",
   },
+  'tr161-valve-stem': {
+    name: "Haste de Válvula TR161",
+    tagline: "Haste de válvula metálica cromada de aperto TR161 / VAMD161, Φ16 × 34.5mm, para furo de jante Φ11.5mm (.453\") em motos, ATVs, scooters e rodas tubeless.",
+    desc: "A haste TR161 (equivalente VAMD161) é uma haste metálica cromada de aperto para rodas tubeless com furo Φ11.5mm (.453\"). Mede Φ16 × 34.5mm e é fixada com vedante HG2, anilha RW12 e porca NH2 para uma montagem rígida e estanque. Inclui núcleo da válvula e tampa GT.",
+    keywords: "haste de válvula TR161, VAMD161, haste metálica, haste de aperto, válvula para moto, válvula para ATV, furo de jante 11.5mm",
+    seoTitle: "Haste de Válvula TR161 | Aperto Cromado, Φ16×34.5, Furo Φ11.5",
+  },
   'pvr30-motorcycle-valve': {
     name: "Válvula de motocicleta PVR30",
     tagline: "Válvula sem câmara compacta curvada a 90° PVR30 para motocicletas e scooters, inflagem fácil em rodas de espaço reduzido.",

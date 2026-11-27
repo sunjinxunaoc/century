@@ -35,12 +35,43 @@ import viArticles from './vi/articles'
 import thCategories from './th/categories'
 import thProducts from './th/products'
 import thArticles from './th/articles'
+import idCategories from './id/categories'
+import idProducts from './id/products'
+import idArticles from './id/articles'
+import msCategories from './ms/categories'
+import msProducts from './ms/products'
+import msArticles from './ms/articles'
+import { tr161Translations } from './tr161-translations'
+import { clipOnSupplements } from './clip-on-supplements'
+import { localePath, stripLocale } from '../i18n'
 
 export { PAGE_SIZE, NEWS_PER_PAGE, tagSlug }
 
-const CATEGORY_TRANSLATIONS = { es: esCategories, ar: arCategories, de: deCategories, pt: ptCategories, ru: ruCategories, zh: zhCategories, vi: viCategories, th: thCategories }
-const PRODUCT_TRANSLATIONS = { es: esProducts, ar: arProducts, de: deProducts, pt: ptProducts, ru: ruProducts, zh: zhProducts, vi: viProducts, th: thProducts }
-const ARTICLE_TRANSLATIONS = { es: esArticles, ar: arArticles, de: deArticles, pt: ptArticles, ru: ruArticles, zh: zhArticles, vi: viArticles, th: thArticles }
+const CATEGORY_TRANSLATIONS = { es: esCategories, ar: arCategories, de: deCategories, pt: ptCategories, ru: ruCategories, zh: zhCategories, vi: viCategories, th: thCategories, id: idCategories, ms: msCategories }
+const PRODUCT_TRANSLATIONS = { es: esProducts, ar: arProducts, de: deProducts, pt: ptProducts, ru: ruProducts, zh: zhProducts, vi: viProducts, th: thProducts, id: idProducts, ms: msProducts }
+const ARTICLE_TRANSLATIONS = { es: esArticles, ar: arArticles, de: deArticles, pt: ptArticles, ru: ruArticles, zh: zhArticles, vi: viArticles, th: thArticles, id: idArticles, ms: msArticles }
+
+for (const [locale, article] of Object.entries(tr161Translations)) {
+  ARTICLE_TRANSLATIONS[locale].articles['tr161-valve-stem'] = article
+}
+
+for (const [locale, supplement] of Object.entries(clipOnSupplements)) {
+  const article = ARTICLE_TRANSLATIONS[locale].articles['clip-on-wheel-weights-guide']
+  const sections = article.content.split(/(?=<h2\b)/)
+  sections.splice(3, 0, supplement.wheels)
+  sections.splice(sections.length - 1, 0, supplement.installation)
+  article.content = sections.join('')
+}
+
+/** Keep links in translated editorial HTML in the reader's current language. */
+function localizeArticleLinks(html, locale) {
+  return html.replace(/\bhref=(['"])(\/(?!\/)[^'"\s]*)\1/g, (match, quote, path) => {
+    const translated = localePath(path, locale)
+    const base = stripLocale(path)
+    if (!/^\/(?:products|news|about|contact|catalog|privacy)(?:\/|$|[?#])/.test(base) && base !== '/') return match
+    return `href=${quote}${translated}${quote}`
+  })
+}
 
 const cache = new Map()
 
@@ -169,7 +200,7 @@ const CATEGORY_GUIDES = {
   },
   'mushroom-patch-plug': {
     tag: null,
-    slugs: ['mushroom-plug-vs-seal-string', 'tyre-patch-vs-plug'],
+    slugs: ['mushroom-plug-vs-seal-string', 'patch-vs-mushroom-plug', 'tyre-patch-vs-plug'],
   },
 }
 
@@ -194,10 +225,19 @@ export function getArticles(locale = 'en') {
   if (locale === 'en' || !ARTICLE_TRANSLATIONS[locale]) return enArticles
   return cached(`articles:${locale}`, () => {
     const dict = ARTICLE_TRANSLATIONS[locale].articles || {}
-    return enArticles.map((article) => {
+    const articles = enArticles.map((article) => {
       const t = dict[article.slug]
-      return t ? { ...article, ...t } : article
+      const translated = t ? { ...article, ...t } : article
+      return { ...translated, content: localizeArticleLinks(translated.content, locale) }
     })
+    const bySlug = new Map(articles.map((article) => [article.slug, article]))
+    return articles.map((article) => ({
+      ...article,
+      related: (article.related || []).map((related) => {
+        const translated = bySlug.get(related.slug)
+        return translated ? { ...related, title: translated.title, desc: translated.desc, date: translated.date } : related
+      }),
+    }))
   })
 }
 

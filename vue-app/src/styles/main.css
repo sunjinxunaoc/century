@@ -168,7 +168,7 @@
 [dir="rtl"] .pr-5 { padding-right: 0; padding-left: 1.25rem; }
 
 [dir="rtl"] .border-l-2 { border-left-style: none; border-right-width: 2px; }
-[dir="rtl"] .border-l-[3px] { border-left-style: none; border-right-width: 3px; }
+[dir="rtl"] .border-l-\[3px\] { border-left-style: none; border-right-width: 3px; }
 
 [dir="rtl"] .text-left { text-align: right; }
 

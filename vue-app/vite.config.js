@@ -1,14 +1,36 @@
-import { defineConfig } from 'vite'
+import { defineConfig, loadEnv } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { buildAllStaticPaths } from './src/paths'
+import { translationChunks, dataChunk } from './scripts/translation-chunks.mjs'
 
 function buildStaticPaths() {
   return buildAllStaticPaths()
 }
 
-export default defineConfig({
-  plugins: [vue()],
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, process.cwd(), '')
+  // Local Vite has no /api/inquiry handler. Reuse the production relay,
+  // where the WeCom webhook key remains in Nginx, never in browser code.
+  const inquiryProxy = {
+    '/api/inquiry': {
+      target: env.INQUIRY_PROXY_TARGET || 'https://centurymanufacture.com',
+      changeOrigin: true,
+      timeout: 20000,
+      proxyTimeout: 20000,
+    },
+  }
+
+  return {
+  plugins: [vue(), translationChunks()],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: dataChunk,
+      },
+    },
+  },
   server: {
+    proxy: inquiryProxy,
     host: '0.0.0.0',
     port: 5173,
     watch: {
@@ -28,6 +50,9 @@ export default defineConfig({
       ],
     },
   },
+  preview: {
+    proxy: inquiryProxy,
+  },
   ssgOptions: {
     dirStyle: 'nested',
     // The i18n store is module-level, so pages must render one at a time;
@@ -40,4 +65,5 @@ export default defineConfig({
       return [...set]
     },
   },
+  }
 })

@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import SiteHeader from './components/SiteHeader.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import WhatsAppFloat from './components/WhatsAppFloat.vue'
+import LiveChat from './components/LiveChat.vue'
 import { useHead } from '@unhead/vue'
 import { useI18n, setLocale, localeFromPath, hreflangLinks } from './i18n'
 
@@ -97,5 +98,6 @@ useHead(() => ({
     </main>
     <SiteFooter />
     <WhatsAppFloat />
+    <LiveChat />
   </div>
 </template>

@@ -46,6 +46,19 @@ npm run preview
 
 ## 📦 Deployment
 
+### Local inquiry / chat submissions
+
+`npm run dev` and `npm run preview` proxy `/api/inquiry` to
+`https://centurymanufacture.com` by default. The production Nginx relay forwards
+the message to the existing WeCom group bot; local Vite does not contain a webhook key.
+Local submissions are **real messages**, not a mock inbox.
+
+To use a different relay origin, set `INQUIRY_PROXY_TARGET` in `.env.local` and
+restart Vite. Leave `VITE_FORM_ENDPOINT` empty to use the same-origin proxy.
+If submissions still fail, inspect the POST `/api/inquiry` response: success requires
+HTTP 2xx and JSON `{"errcode":0}`. A 404/405 indicates the relay path is missing or
+does not accept POST; a nonzero `errcode` indicates the upstream bot rejected the request.
+
 This is a **completely static** site. The build output in `dist/` can be deployed to any static host or your own server (Nginx / Apache / cPanel) with no server-side runtime.
 
 Upload the **contents** of `dist/` to your web root. See [`DEPLOY.md`](./DEPLOY.md) for details.

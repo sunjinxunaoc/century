@@ -23,6 +23,8 @@ const FLAG_COUNTRY = {
   zh: 'China',
   vi: 'Vietnam',
   th: 'Thailand',
+  id: 'Indonesia',
+  ms: 'Malaysia',
 }
 
 // Rect-style flags built from simple shapes for reliable rendering everywhere.
@@ -71,6 +73,16 @@ const FLAG_SVG = {
   <rect y="2.4" width="16" height="1.5" fill="#ffffff"/>
   <rect y="5.1" width="16" height="1.9" fill="#2d2a4a"/>
   <rect y="7.9" width="16" height="1.5" fill="#ffffff"/>`,
+  // Indonesia
+  id: `<rect width="16" height="11" fill="#ffffff"/>
+  <rect width="16" height="5.5" fill="#ce1126"/>`,
+  // Malaysia
+  ms: `<rect width="16" height="11" fill="#ffffff"/>
+  <rect y="0" width="16" height="0.92" fill="#cc0001"/><rect y="0.92" width="16" height="0.92" fill="#ffffff"/><rect y="1.84" width="16" height="0.92" fill="#cc0001"/><rect y="2.76" width="16" height="0.92" fill="#ffffff"/><rect y="3.68" width="16" height="0.92" fill="#cc0001"/><rect y="4.6" width="16" height="0.92" fill="#ffffff"/><rect y="5.52" width="16" height="0.92" fill="#cc0001"/><rect y="6.44" width="16" height="0.92" fill="#ffffff"/><rect y="7.36" width="16" height="0.92" fill="#cc0001"/><rect y="8.28" width="16" height="0.92" fill="#ffffff"/><rect y="9.2" width="16" height="0.92" fill="#cc0001"/><rect y="10.12" width="16" height="0.88" fill="#ffffff"/>
+  <rect width="7.2" height="6.4" fill="#010066"/>
+  <path d="M3.6 1.4 a2.1 2.1 0 1 0 0 3.6 a2.4 2.4 0 1 1 0 -3.6" fill="#ffcc00"/>
+  <path d="M4.9 2.5 l.16 .38 .4 -.08 -.26 .32 .28 .3 -.4 -.08 -.18 .38 -.18 -.38 -.4 .08 .28 -.3 -.26 -.32 .4 .08z" fill="#ffcc00"/>
+  <path d="M2.3 4.6 l.16 .38 .4 -.08 -.26 .32 .28 .3 -.4 -.08 -.18 .38 -.18 -.38 -.4 .08 .28 -.3 -.26 -.32 .4 .08z" fill="#ffcc00"/>`,
 }
 
 function flagInner(code) {

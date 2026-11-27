@@ -6,6 +6,8 @@ import arCategories from '../src/data/ar/categories.js'
 import deCategories from '../src/data/de/categories.js'
 import ptCategories from '../src/data/pt/categories.js'
 import ruCategories from '../src/data/ru/categories.js'
+import idCategories from '../src/data/id/categories.js'
+import msCategories from '../src/data/ms/categories.js'
 
 const BASE = 'https://centurymanufacture.com'
 const lastmod = new Date().toISOString().slice(0, 10)
@@ -21,6 +23,8 @@ const LOCALES = [
   { code: 'zh', prefix: '/zh' },
   { code: 'vi', prefix: '/vi' },
   { code: 'th', prefix: '/th' },
+  { code: 'id', prefix: '/id' },
+  { code: 'ms', prefix: '/ms' },
 ]
 
 // Locale-independent paths, expanded per locale below.
@@ -108,6 +112,10 @@ const ptCatName = (slug) => (ptCategories.categories[slug] && ptCategories.categ
 const ptSubName = (slug) => ptCategories.subcategories[slug] || ''
 const ruCatName = (slug) => (ruCategories.categories[slug] && ruCategories.categories[slug].name) || ''
 const ruSubName = (slug) => ruCategories.subcategories[slug] || ''
+const idCatName = (slug) => (idCategories.categories[slug] && idCategories.categories[slug].name) || ''
+const idSubName = (slug) => idCategories.subcategories[slug] || ''
+const msCatName = (slug) => (msCategories.categories[slug] && msCategories.categories[slug].name) || ''
+const msSubName = (slug) => msCategories.subcategories[slug] || ''
 
 const llms = `# Century Auto Parts - Hebei Century Auto Parts Co., Ltd.
 > Professional manufacturer of wheel balancing weights, tyre valves, TPMS, tyre seal strings, tyre patches and mushroom patch plugs since 2010.
@@ -115,7 +123,7 @@ const llms = `# Century Auto Parts - Hebei Century Auto Parts Co., Ltd.
 Website: [centurymanufacture.com](${BASE})
 Phone: +86 15633632668
 Email: info@centurymanufacture.com
-Languages: [English](${BASE}/), [Spanish](${BASE}/es/), [Arabic](${BASE}/ar/), [German](${BASE}/de/), [Portuguese](${BASE}/pt/), [Russian](${BASE}/ru/)
+Languages: [English](${BASE}/), [Spanish](${BASE}/es/), [Arabic](${BASE}/ar/), [German](${BASE}/de/), [Portuguese](${BASE}/pt/), [Russian](${BASE}/ru/), [简体中文](${BASE}/zh/), [Tiếng Việt](${BASE}/vi/), [ไทย](${BASE}/th/), [Bahasa Indonesia](${BASE}/id/), [Bahasa Melayu](${BASE}/ms/)
 
 ## Pages
 - [Home](${BASE}/)
@@ -185,6 +193,12 @@ ${categories.map(c => `- [${ptCatName(c.slug) || c.name}](${BASE}/pt/products/${
 
 ## Категории (Русский)
 ${categories.map(c => `- [${ruCatName(c.slug) || c.name}](${BASE}/ru/products/${c.slug}/)`).join('\n')}
+
+## Kategori (Bahasa Indonesia)
+${categories.map(c => `- [${idCatName(c.slug) || c.name}](${BASE}/id/products/${c.slug}/)`).join('\n')}
+
+## Kategori (Bahasa Melayu)
+${categories.map(c => `- [${msCatName(c.slug) || c.name}](${BASE}/ms/products/${c.slug}/)`).join('\n')}
 
 ## Subcategories & Products
 ${categories.map(c => {

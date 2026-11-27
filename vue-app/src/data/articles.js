@@ -1,6 +1,277 @@
 ﻿export const articles = [
 
   {
+    slug: 'epdm-vs-natural-rubber-tyre-valves',
+    title: 'EPDM vs Natural Rubber Tyre Valves: Which Lasts Longer?',
+    seoTitle: 'EPDM vs Natural Rubber Tyre Valves: Which Lasts Longer?',
+    date: 'November 27, 2026',
+    dateISO: '2026-11-27',
+    tags: ['Product Guide', 'Tyre Valves'],
+    img: '/images/articles/epdm-vs-natural-rubber-tyre-valves.png',
+    imgAlt: 'EPDM and natural rubber tyre valves - TR412 TR413 TR414 TR415 rubber valves comparison',
+    desc: 'EPDM vs natural rubber tyre valves compared: ozone, UV, heat and sealing performance, and how the material affects the life of TR412, TR413, TR414 and TR415 rubber valves.',
+    seoDescription: 'EPDM vs natural rubber tyre valves: compare ozone, UV, heat resistance and sealing life, and learn which rubber is best for TR412, TR413, TR414 and TR415 valves.',
+    seoKeywords: 'EPDM rubber tyre valve, natural rubber valve, rubber tyre valve TR412 TR413 TR414 TR415, EPDM vs natural rubber, ozone resistant tyre valve, rubber valve supplier, tyre valve manufacturer China',
+    faq: [
+      { q: 'Is EPDM better than natural rubber for tyre valves?', a: 'For most applications, yes. EPDM resists ozone, UV and heat far better than natural rubber, so it lasts longer on a valve that is exposed to the weather. Natural rubber is stronger and softer but ages faster outdoors.' },
+      { q: 'Why do EPDM valves last longer?', a: 'EPDM has a saturated polymer backbone that resists ozone attack and UV degradation, and it keeps its elasticity and seal over a wide temperature range. Natural rubber contains unsaturated double bonds that crack and harden when exposed to ozone and sunlight.' },
+      { q: 'Do you supply both EPDM and natural rubber tyre valves?', a: 'Yes. We manufacture both EPDM and natural rubber valve series, including the TR412, TR413, TR414, TR414C and TR415 range, and can advise on the right material for your market and climate.' },
+      { q: 'Which material is better in hot climates?', a: 'EPDM. Its higher heat resistance and low compression set keep the valve sealing in high temperatures, while natural rubber ages faster under sustained heat and sunlight.' },
+      { q: 'Are EPDM and natural rubber valves interchangeable?', a: 'Physically they can share the same dimensions and rim hole, but they are not equal in durability. Specify the material you need, because the two can look identical but perform very differently over time.' },
+    ],
+    content: `
+      <p>Rubber tyre valves are the most common valve type on passenger cars and light trucks - the familiar <strong>TR412, TR413, TR414, TR414C and TR415</strong> series. The same-looking valve can have a very different service life depending on the rubber it is moulded from. The two main materials are <strong>EPDM (ethylene propylene diene monomer) rubber</strong> and <strong>natural rubber (NR)</strong>. This guide explains how they differ, and which to choose for your market.</p>
+
+      <h2>What the rubber does in a tyre valve</h2>
+      <p>A rubber valve seals the rim hole of a tubeless tyre and holds the inflation pressure while the wheel flexes at speed. Because it sits outside the rim, it is exposed to <strong>ozone, UV light, rain, brake heat and temperature swings</strong>. Over years of service it must stay elastic and keep sealing - without cracking, hardening or leaking. The rubber compound is therefore the part that decides how long the valve lasts.</p>
+
+      <h2>EPDM rubber: the long-life choice</h2>
+      <ul>
+        <li><strong>Superior ozone and UV resistance</strong> - EPDM's saturated backbone resists the ozone attack that cracks natural rubber. This is the single most important property for a valve that lives in the open air.</li>
+        <li><strong>Excellent heat resistance</strong> - EPDM withstands sustained temperatures above 120&deg;C, so it survives brake heat and hot-climate roads without premature ageing.</li>
+        <li><strong>Low compression set</strong> - it stays soft and keeps its seal over time, so the valve does not deform or leak under pressure.</li>
+        <li><strong>Long service life</strong> - resists hardening, yellowing and cracking for many years.</li>
+      </ul>
+      <p>This is why most quality and OEM rubber valves, and nearly all TPMS-compatible valve stems, are built with EPDM rubber.</p>
+
+      <h2>Natural rubber: strong and flexible, but less durable outdoors</h2>
+      <ul>
+        <li><strong>Higher tensile and tear strength</strong> - natural rubber resists tearing during fitting and removal.</li>
+        <li><strong>Better resilience and softness</strong> - returns to shape quickly and feels more flexible.</li>
+        <li><strong>Good low-temperature performance</strong> - stays flexible in cold weather.</li>
+      </ul>
+      <p><strong>Potential cost advantage:</strong> natural rubber may have a raw-material cost around <strong>20-50% lower than EPDM</strong>, depending on market prices, material grade, compound formulation and order volume. This is an indicative raw-material comparison, not a guaranteed finished-valve price difference; the final cost also depends on processing, bonding requirements and quality specifications.</p>
+      <p>However, natural rubber contains unsaturated double bonds, which make it <strong>vulnerable to ozone and UV cracking</strong>. Exposed to the elements, a natural rubber valve can harden, yellow and develop surface cracks sooner than an EPDM valve, potentially leading to slow leaks and a shorter service life.</p>
+
+      <h2>Side-by-side comparison</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Property</th><th>EPDM rubber</th><th>Natural rubber (NR)</th></tr></thead>
+          <tbody>
+            <tr><td>Ozone resistance</td><td>Excellent</td><td>Poor</td></tr>
+            <tr><td>UV / weather resistance</td><td>Excellent</td><td>Poor</td></tr>
+            <tr><td>Heat resistance</td><td>High (120&deg;C+)</td><td>Moderate (~100&deg;C)</td></tr>
+            <tr><td>Low-temperature flexibility</td><td>Good</td><td>Excellent</td></tr>
+            <tr><td>Compression set / sealing</td><td>Low (better seal)</td><td>Higher</td></tr>
+            <tr><td>Tensile / tear strength</td><td>Moderate</td><td>High</td></tr>
+            <tr><td>Resilience / softness</td><td>Moderate</td><td>High</td></tr>
+            <tr><td>Service life outdoors</td><td>Long</td><td>Shorter</td></tr>
+            <tr><td>Indicative raw-material cost</td><td>Baseline</td><td>May be 20-50% lower*</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><em>*Indicative raw-material comparison only. Actual finished-valve pricing varies with market conditions, compound specification, processing, bonding requirements and order quantity.</em></p>
+
+      <h2>Which should you choose?</h2>
+      <p>For most passenger car, light truck and tubeless applications, <strong>EPDM rubber is the better long-term choice</strong> because a valve that refuses to crack and leak is what keeps a tyre safely inflated. Natural rubber valves remain an option where softness, high strength or cost sensitivity is the priority, but they need more care in hot, sunny and high-ozone environments.</p>
+
+      <h2>Buying notes for distributors</h2>
+      <ul>
+        <li><strong>Specify the material</strong> on the order - EPDM and natural rubber valves can look identical, so the compound should be stated, not assumed.</li>
+        <li><strong>Confirm ozone and heat performance</strong> with your supplier, especially for hot-climate and high-mileage markets.</li>
+        <li><strong>Check the brass bond</strong> on EPDM valves - EPDM is harder to bond to brass than natural rubber, so ask about the vulcanising and bonding process.</li>
+        <li><strong>Stock both</strong> if your customers serve different price points, but position EPDM as the durable, long-life option.</li>
+      </ul>
+      <p>We manufacture both EPDM and natural rubber valve series, including <a href="/products/tyre-valves/passenger-car-light-truck-valves/">TR412, TR413, TR414, TR414C and TR415</a>. For the full range, see our <a href="/news/tyre-valve-guide/">tyre valve types guide</a>, or <a href="/contact/">contact our team</a> for a factory-direct quote.</p>
+      <div class="sources">
+        <strong>Sources</strong>
+        <ul>
+          <li>Ozone, UV and heat ageing behaviour of EPDM versus natural rubber - rubber industry material data</li>
+          <li>Valve materials, dimensions and pressure ratings: Century Auto Parts published product specifications</li>
+        </ul>
+      </div>
+    `,
+    related: [
+      { slug: 'tyre-valve-guide', title: 'Tyre Valve Types Explained', date: 'August 1, 2026', desc: 'TR series, truck & bus and agricultural valves.', tag: 'Tyre Valves' },
+      { slug: 'tr413-vs-tr414-tyre-valve', title: 'TR413 vs TR414 Tyre Valves', date: 'September 24, 2026', desc: 'The single most asked comparison in the TR series.', tag: 'Comparison' },
+    ],
+  },
+  {
+    slug: 'patch-vs-mushroom-plug',
+    title: 'Tyre Patch vs Mushroom Plug: Which Repair Should You Choose?',
+    date: 'November 25, 2026',
+    dateISO: '2026-11-25',
+    tags: ['Repairs', 'Tyre Patch'],
+    img: '/images/articles/tyre-patch-vs-plug.webp',
+    imgAlt: 'Tyre patch and mushroom patch plug side by side for puncture repair comparison',
+    desc: 'Tyre patch or mushroom plug? Both give a permanent repair, but they suit different punctures. A plain-language guide for drivers and workshop technicians on picking the right tyre repair - and what to ask before you pay.',
+    faq: [
+      { q: 'What is the difference between a patch and a mushroom plug?', a: 'A patch is a rubber pad bonded to the inner liner from inside the tyre - like a bandage for the puncture from the inside. A mushroom plug combines a plug and a patch in one piece: the stem fills the injury channel while the cap seals the liner, so both the inside and the outside of the hole are closed in one step.' },
+      { q: 'Is a mushroom plug better than a patch?', a: 'For many crown and tread punctures the mushroom plug gives a complete one-step seal of the whole injury channel, which is why it is often the preferred permanent repair for passenger and light-truck tyres. A patch is fully adequate for a small, clean tread puncture and is faster and cheaper to fit.' },
+      { q: 'Why does a mushroom plug repair cost more?', a: 'The unit itself is a structured part rather than a flat pad, and fitting it takes more steps: reaming the hole, drawing the stem through, trimming and sealing. Higher-end repairs usually include a wheel balance and inspection, which add to the labour.' },
+      { q: 'When should I not repair a tyre?', a: 'Never repair a sidewall injury, a bulge, cracked rubber, an injury that is too large for the repair standard, or a tyre that is badly aged. A sidewall puncture is not something to patch - it should be replaced.' },
+    ],
+    content: `
+      <p>Walk into almost any tyre shop with a puncture and you will hear the same question in different words: <strong>patch or mushroom plug?</strong> Both are permanent repairs when done correctly, yet they are often priced differently and recommended for different situations. Drivers want to know whether paying more actually buys a safer tyre. Workshop owners want to stock what gives a clean result and repeat customers. This guide explains the difference in plain language, when to choose each, and what to ask before you say yes.</p>
+
+      <h2>Patch first: the inner-liner bandage</h2>
+      <p>A <strong>tyre patch</strong> is a rubber pad. The technician removes the tyre, buffs the inner liner around the injury, applies a self-vulcanizing cement and bonds the patch to the inside of the tyre. It is quick, low-cost and permanent for a simple tread puncture - but it only seals the inside of the hole. The outer channel in the tread remains open, so on a very small, clean puncture this is rarely a problem. For a small nail or screw hole on a car used mainly around town, a patch is a perfectly good everyday repair.</p>
+      <p>The image that clicks for most people: a patch is like a <strong>bandage on the inside</strong> of the tyre. It stops the leak cleanly and permanently for the right injury.</p>
+
+      <h2>The mushroom plug: the one-step full seal</h2>
+      <p>A <strong>mushroom patch plug</strong> looks like its name: a flat cap with a stem attached. The technician reams the puncture, draws the stem through the injury from the inside, trims it level on the outside and presses the cap onto the buffed inner liner. In a single step it closes <strong>both</strong> the inner liner and the injury channel itself - like a seal and a stitch at once.</p>
+      <p>Because it fills the whole channel, the <strong>mushroom plug</strong> is the stronger choice for larger or angled injuries, and it is the repair most shops prefer for the front axle and for tyres that run fast and hot. On a new or expensive tyre - and on the heavier, higher-torque tyres of electric vehicles - the extra margin of a mushroom repair is simply peace of mind.</p>
+      <p>Our mushroom patch plug range covers the common stem diameters and cap sizes used on passenger cars and light trucks. See <a href="/products/mushroom-patch-plug/">mushroom patch plugs</a> for sizes and availability.</p>
+
+      <h2>Why the mushroom repair costs more</h2>
+      <p>The price gap is real work, not margin alone:</p>
+      <ul>
+        <li><strong>A structured part.</strong> A mushroom unit is a moulded plug-and-patch assembly, more complex to make than a flat pad.</li>
+        <li><strong>More steps.</strong> It needs reaming, drawing the stem through, trimming and sealing - not just buff-and-press.</li>
+        <li><strong>Often a balance as well.</strong> Many premium repairs include a dynamic balance so the wheel does not vibrate at speed.</li>
+      </ul>
+      <p>That third point matters: a repair that removes weight from a wheel can throw it out of balance. For a front wheel especially, <a href="/products/wheel-balancing-weights/">wheel balancing</a> after a repair is not an upsell - it is how the wheel stays smooth.</p>
+
+      <h2>Patch or mushroom: a simple decision guide</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Your situation</th><th>Best choice</th></tr></thead>
+          <tbody>
+            <tr><td>Small nail / screw, clean hole, town driving</td><td>Patch</td></tr>
+            <tr><td>Larger or angled injury, highways and long trips</td><td>Mushroom plug</td></tr>
+            <tr><td>New or expensive tyre, or electric vehicle</td><td>Mushroom plug</td></tr>
+            <tr><td>Front axle, fast and hot running</td><td>Mushroom plug</td></tr>
+            <tr><td>Sidewall injury, bulge, cracks, or very worn tyre</td><td>Do not repair - replace</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Some tyres cannot be repaired at all</h2>
+      <p>No method fixes everything. A <strong>sidewall puncture</strong> is the classic cannot: the sidewall is the thinnest, most flexible part of the tyre and it flexes on every rotation. A bulge, a cracked casing, an injury too large for the repair standard, or a badly aged tyre should be replaced, not patched. The safety decision comes before the price decision.</p>
+
+      <h2>Ask the shop these three questions</h2>
+      <p>Do not just ask the price. Ask:</p>
+      <ul>
+        <li>Is this a <strong>patch or a mushroom plug?</strong></li>
+        <li>Does the price <strong>include a wheel balance?</strong></li>
+        <li>Is my injury <strong>suitable for this repair</strong>, and is it inside the repairable area?</li>
+      </ul>
+      <p>Two of the three routinely separate a careful shop from one that is guessing.</p>
+
+      <h2>The workshop and distributor view</h2>
+      <p>Both repairs belong in a full tyre-service range. A <a href="/products/tyre-patch/">tyre patch</a> is the fast, economical workhorse; a <a href="/products/mushroom-patch-plug/">mushroom patch plug</a> is the higher-value repair for the jobs that run fastest. Alongside them, a <a href="/products/tyre-seal-string/">tyre seal string</a> covers genuine roadside emergencies (temporary, until a permanent repair is fitted). Choosing by the injury - not by habit - is what protects the customer, the workshop's reputation and the distributor's reorder rate. For the wider comparison across all three methods, see <a href="/news/tyre-patch-vs-plug/">patch vs plug vs mushroom plug</a> and <a href="/news/mushroom-plug-vs-seal-string/">mushroom plug vs seal string</a>.</p>
+
+      <h2>Frequently asked questions</h2>
+      <p><strong>Is a patch enough for a puncture?</strong> For a small, clean tread puncture, yes - a correctly fitted patch is a permanent repair and the everyday standard.</p>
+      <p><strong>Why is a mushroom plug recommended for fast driving?</strong> Because it seals the whole injury channel, not just the inner liner, which is more resistant on tyres that run hot and flex hard.</p>
+      <p><strong>Should I always choose the more expensive repair?</strong> No. Match the repair to the injury, the tyre and the driving. The more expensive option is only worth it when the situation calls for it.</p>
+      <p><strong>Can a mushroom plug be used on any puncture?</strong> Only inside the repairable area and within the tyre maker's limits. Outside those, no repair method applies.</p>
+
+      <div class="sources">
+        <strong>Sources</strong>
+        <ul>
+          <li>Patch and mushroom plug repair practice, repairable-area limits and fitting steps: industry-standard tyre repair guidance</li>
+          <li>Patch, mushroom plug and seal string ranges and fitment: Century Auto Parts published product data</li>
+        </ul>
+      </div>
+    `,
+    related: [
+      { slug: 'tyre-patch-vs-plug', title: 'Tyre Patch vs Plug vs Mushroom Patch Plug', date: 'July 18, 2026', desc: 'Which repair method should you use?', tag: 'Repairs' },
+      { slug: 'mushroom-plug-vs-seal-string', title: 'Mushroom Patch Plug vs Seal String', date: 'September 24, 2026', desc: 'One-step repair vs emergency string - when to use each.', tag: 'Comparison' },
+    ],
+  },
+  {
+    slug: 'fe-wheel-weights',
+    title: 'Fe (Steel) Wheel Weights Guide: Sizes, Finishes & Buying Tips',
+    date: 'November 23, 2026',
+    dateISO: '2026-11-23',
+    tags: ['Product Guide', 'Wheel Weights'],
+    img: '/images/articles/fe-wheel-weights.webp',
+    imgAlt: 'Galvanized, gray coated and black coated Fe (steel) adhesive wheel weights in 5 g and 1/4 oz strips',
+    desc: 'Fe (steel) wheel weights explained: how the Fe 10 metal and Fe 5 metal models read, what sizes are available from 5g to 60g plus 1/4oz OZ series, galvanized, gray and black coated finishes, and how to buy steel adhesive and clip-on weights in bulk.',
+    seoTitle: 'Fe (Steel) Wheel Weights: Sizes, Finishes & Buying Guide',
+    seoDescription: 'Fe (steel) wheel weights guide: Fe 10 metal, Fe 5 metal, 5g-60g and 1/4oz OZ series, galvanized / gray / black coated finish options, adhesive vs clip-on, and bulk buying tips from a wheel weight manufacturer.',
+    seoKeywords: 'fe wheel weights, fe 10 metal, fe 5 metal, 5 fe wheel weights, steel wheel weights, fe weight, 1 oz fe, 1 4 oz fe, adhesive steel wheel weights, steel adhesive wheel weight, clip on steel wheel weights, coated wheel weights, black wheel weights, steel wheel balancing weights',
+    faq: [
+      { q: 'What does "Fe" mean in fe wheel weights?', a: 'Fe is the chemical symbol for iron, so "Fe wheel weights" means steel wheel balancing weights. They are the mainstream, lead-free replacement for old lead (Pb) weights, offering the same balancing performance without lead restrictions.' },
+      { q: 'What is the Fe 10 metal model?', a: 'Fe 10 metal refers to a steel wheel weight with a 10g segment - a common adhesive or clip-on size for passenger wheels. The term "metal" in Fe 10 metal / Fe 5 metal highlights that the 10g or 5g segment is made of steel (Fe) rather than another material.' },
+      { q: 'Are Fe and steel wheel weights the same thing?', a: 'Yes. Fe is the chemical symbol for iron, and wheel weights labelled Fe are steel weights. In practice Fe, steel and steel adhesive / steel clip-on all describe the same lead-free product type.' },
+      { q: 'What sizes do Fe wheel weights come in?', a: 'Fe adhesive strips typically run from 5g to 60g (for example 5g x 12 or (5g + 10g) x 4 per 60g strip), and the OZ series includes standard segments such as 1/4oz, 1/2oz and 1oz. Truck clip-on Fe weights run up to 500g.' },
+      { q: 'Can I buy Fe wheel weights with black or gray coating?', a: 'Yes. Fe wheel weights are available galvanized (zinc plated), gray coated (epoxy powder) or black coated, in both adhesive and clip-on types, so you can match the finish to the rim and the market.' },
+    ],
+    content: `
+      <p><strong>Fe wheel weights</strong> - steel wheel balancing weights - are the mainstream lead-free choice for passenger, light truck and commercial wheels. If you have searched for <strong>fe 10 metal</strong>, <strong>fe 5 metal</strong>, <strong>fe weight</strong> or simply <strong>steel wheel weights</strong>, this guide explains what the model names mean, the sizes and finishes available, and how to buy steel adhesive and clip-on weights in bulk from a manufacturer.</p>
+
+      <figure>
+        <a href="/products/wheel-balancing-weights/fe-wheel-balancing-weights/"><img src="/images/products/Wheel%20Balancing%20Weights/Fe%20Adhensive%20Wheel%20Weight%20CTR-FE-01A.webp" alt="Fe adhesive wheel weight strips with 5g and 10g segments" loading="lazy"></a>
+        <figcaption>Fe (steel) adhesive wheel weights in 5g and 10g segments</figcaption>
+      </figure>
+
+      <h2>What are Fe wheel weights?</h2>
+      <p><strong>Fe</strong> is the chemical symbol for iron, so a Fe wheel weight is simply a <strong>steel wheel balancing weight</strong>. Steel weights have replaced lead (Pb) as the standard across most export markets because they are lead-free, comply with EU, UK, Canadian and US regulations, and balance a wheel identically to lead for the same mass. For the full material comparison, see our <a href="/news/fe-vs-pb-wheel-weights/">Fe vs Pb wheel weight guide</a>.</p>
+      <p>In wholesale catalogues and searches you will see several names for the same thing - <strong>fe wheel weights</strong>, <strong>steel wheel weights</strong>, <strong>steel adhesive wheel weights</strong> and <strong>steel clip-on wheel weights</strong>. They all describe lead-free steel weights, available in adhesive (stick-on) and clip-on types.</p>
+
+      <h2>Fe model names: what do Fe 10 metal and Fe 5 metal mean?</h2>
+      <p>Searching for <strong>fe 10 metal</strong> or <strong>fe 5 metal</strong> is common when buyers look for a specific steel weight size. The number after "Fe" is the mass of the segment:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Model name</th><th>Meaning</th><th>Typical use</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Fe 5 metal</strong></td><td>Steel wheel weight, 5g segment</td><td>Fine passenger-wheel corrections; adhesive strips</td></tr>
+            <tr><td><strong>Fe 10 metal</strong></td><td>Steel wheel weight, 10g segment</td><td>Common adhesive / clip-on passenger size</td></tr>
+            <tr><td>5 fe wheel weights</td><td>5g steel weights / 5 pieces of Fe</td><td>Light-balance jobs, strips of 5g segments</td></tr>
+            <tr><td>1 oz fe / 1/4 oz fe</td><td>Steel weights in the OZ series</td><td>US-measuring balancing machines; 1/4oz, 1/2oz, 1oz</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The key point: <strong>the same mass balances the same wheel</strong> regardless of whether the weight is made of steel, zinc or lead - the material choice is about compliance, cost and physical size, not balancing result. So when ordering, match the <strong>size series</strong> (gram or OZ) to the balancing machine your customer uses.</p>
+
+      <h2>Sizes: gram and OZ series</h2>
+      <p>Fe adhesive weights are supplied as strips with pre-scored segments. Common configurations include <strong>5g x 12</strong>, <strong>(5g + 10g) x 4</strong> and OZ-series <strong>1/4oz x 12</strong> strips.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Series</th><th>Segment sizes</th><th>Typical strip total</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Gram series</strong></td><td>5g, 10g, 15g, up to 60g</td><td>60g per strip</td><td>Most of the world; fine corrections</td></tr>
+            <tr><td><strong>OZ series</strong></td><td>1/4oz, 1/2oz, 1oz, up to 2oz</td><td>3oz per strip (1/4oz x 12)</td><td>US and export machines that read ounces</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Because one ounce equals 28.3495 grams, a 1/4oz segment equals about 7.09g and a 1oz segment about 28.35g. For a full conversion reference, see our <a href="/news/wheel-weight-conversion-chart/">wheel weight conversion chart</a>.</p>
+
+      <h2>Finishes: galvanized, gray and black</h2>
+      <p>Steel weights are coated to resist corrosion and, on clip-on types, to protect the rim from galvanic corrosion. The three standard options are:</p>
+      <ul>
+        <li><strong>Galvanized (zinc plated)</strong> - the bright, low-cost standard finish.</li>
+        <li><strong>Gray coated</strong> - an epoxy powder coat that blends with many alloy rims.</li>
+        <li><strong>Black coated</strong> - a black epoxy finish for dark rims and premium fitment.</li>
+      </ul>
+      <p>Adhesive strips also vary by their tape backing - blue (standard), white, or premium <strong>Norton or 3M</strong> - and the tape, not the metal, is usually what decides whether a stick-on weight stays on the rim. See our <a href="/news/wheel-weight-tape-comparison/">wheel weight tape comparison</a> for the detail.</p>
+
+      <h2>Adhesive vs clip-on steel weights</h2>
+      <p>Steel weights come in two mounting types:</p>
+      <ul>
+        <li><strong>Adhesive (stick-on)</strong> - bonded to the inner barrel of the rim, hidden behind the spokes; best for alloy and aluminum wheels.</li>
+        <li><strong>Clip-on</strong> - a spring clip that grips the rim flange; best for steel rims, some alloy rims and heavy truck wheels.</li>
+      </ul>
+      <p>Most distributors stock both so they can serve alloy and steel wheels. The rule of thumb is <strong>adhesive for alloy, clip-on for steel</strong>. For the full clip-on range and profiles, see our <a href="/news/clip-on-wheel-weights-guide/">clip-on wheel weights buying guide</a>.</p>
+
+      <h2>Buying Fe wheel weights in bulk</h2>
+      <p>When sourcing steel wheel weights from a manufacturer, confirm four things:</p>
+      <ol>
+        <li><strong>The size series</strong> - gram or OZ, matching your customers' balancing machines.</li>
+        <li><strong>The finish</strong> - galvanized, gray or black, for the wheels you serve.</li>
+        <li><strong>The tape</strong> (adhesive type) - blue, white, Norton or 3M for your climate.</li>
+        <li><strong>Packing</strong> - strips per box, boxes per carton, and private-label carton or retail options.</li>
+      </ol>
+      <p>We manufacture Fe adhesive and clip-on weights in both series from 5g, with galvanized, gray or black finishes and blue, white, Norton or 3M tape. Browse the <a href="/products/wheel-balancing-weights/fe-wheel-balancing-weights/">Fe wheel balancing weights range</a> or <a href="/contact/">send your size list for a quote</a>.</p>
+
+      <div class="sources">
+        <strong>Sources</strong>
+        <ul>
+          <li>Material properties (Fe / steel density) and compliance: our Fe vs Pb wheel weight comparison</li>
+          <li>Size series and finish options: Century Auto Parts published product data</li>
+        </ul>
+      </div>
+    `,
+    related: [
+      { slug: 'fe-vs-pb-wheel-weights', title: 'Fe vs Pb Wheel Weights: Steel or Lead?', date: 'September 29, 2026', desc: 'Steel vs lead - compliance, cost and size compared.', tag: 'Comparison' },
+      { slug: 'clip-on-wheel-weights-guide', title: 'Clip-On Wheel Weights: Wholesale Buying Guide', date: 'October 20, 2026', desc: 'Steel and alloy rim fitment, profiles and sizes.', tag: 'Wheel Weights' },
+      { slug: 'adhesive-wheel-weight-sizes', title: 'Adhesive Wheel Weight Sizes: Gram & OZ Chart', date: 'September 20, 2026', desc: 'Strip sizes, segments and weight series explained.', tag: 'Wheel Weights' },
+    ],
+  },
+
+  {
     slug: 'v3-20-4-valve-stem',
     title: 'V3-20-4 Valve Stem: Sizes, Fitment & Truck/Bus Buying Guide',
     date: 'November 20, 2026',
@@ -227,11 +498,15 @@
     img: '/images/articles/tyre-patches-wholesale.webp',
     imgAlt: 'Tyre patches of different sizes and box packing for wholesale distribution',
     desc: 'Tyre patches wholesale buying guide: how patches are sized, what box and pack quantities to buy, US vs EU styles, private label and how to build a profitable patch assortment.',
+    seoTitle: 'Tyre Patches Wholesale | Tire Repair Patches Wholesale Supplier',
+    seoDescription: 'Tyre patches wholesale: sizes, box & carton packing, US vs EU style, private label and MOQ for tire repair patches. Buy wholesale from a patch manufacturer.',
+    seoKeywords: 'tyre patches wholesale, tire patches wholesale, tire repair patches wholesale, tyre repair patches wholesale, buy tyre patches bulk, wholesale tyre patch',
     faq: [
       { q: 'What is the minimum wholesale order for tyre patches?', a: 'MOQ varies by patch size and pack type. We accept mixed-assortment orders - combining round, oval, square, US-style and EU-style patches in one shipment - and small trial orders are available before you commit to bulk. See the ordering guide for current minimums.' },
       { q: 'How are tyre patch sizes labelled?', a: 'Patches are sized by their diameter (round), length and width (oval/square), or by ply and repair class. A patch must be large enough to cover the injury plus the required overlap around it; the repair standard you follow sets the minimum coverage.' },
       { q: 'Should I buy US-style or EU-style patches?', a: 'Stock the style your workshops are already trained on. US-style patches are self-vulcanizing radial/all-purpose units; EU-style units add ply reinforcement. Carrying both lets one supplier serve mixed fleets without retraining shops.' },
       { q: 'Can tyre patches be private labelled?', a: 'Yes. Custom branding, retail-ready card packing and barcodes are standard options. OEM/ODM packing carries a higher MOQ because of the packaging tooling involved.' },
+      { q: 'What is the MOQ for tyre repair patches wholesale, and can I combine sizes?', a: 'MOQ varies by patch size and pack type, and we accept mixed-assortment wholesale orders - combining round, oval, square, US-style and EU-style patches in one shipment so you can open a full range. Small trial orders are available before you commit to bulk.' },
     ],
     content: `
       <p>For distributors, <strong>tyre patches wholesale</strong> is a steady, repeat-purchase line: every puncture a workshop repairs consumes a patch, week in and week out. The margin is in the <em>assortment</em> - stocking the right sizes, styles and pack quantities so no customer ever hears "we don't have that size". This guide covers how patches are sized, what box and pack quantities to buy, US-style versus EU-style, private label, and how to assemble an assortment that turns a commodity into a dependable reorder business.</p>
@@ -1011,6 +1286,8 @@
     img: '/images/articles/wheel-weight-conversion-chart.webp',
     imgAlt: 'Wheel weight gram to ounce conversion chart',
     desc: 'Quick wheel weight conversion chart: grams to ounces and ounces to grams, 5 g to 500 g, covering passenger strips and truck weights.',
+    seoTitle: 'Grams to Ounces Converter & Wheel Weight Chart (5g - 500g)',
+    seoDescription: 'Convert grams to ounces and ounces to grams instantly: 5g = 0.18oz, 100g = 3.53oz, 500g = 17.64oz. Free wheel weight conversion chart for 5g-500g passenger and truck weights.',
     faq: [
       { q: 'How many grams are in an ounce for wheel weights?', a: 'One ounce equals exactly 28.3495 grams. A 0.25 oz weight is about 7.1 g, 1 oz is about 28.3 g, and a 60 g strip is about 2.12 oz.' },
       { q: 'Why do wheel weights come in grams and ounces?', a: 'Grams are the convention in most of the world, while ounces are standard in the US market. Most factories, including ours, offer the same weights in both gram and OZ series so buyers can order in the convention their machines use.' },
@@ -1019,6 +1296,40 @@
     ],
     content: `
       <p>Balancing machines in the US read ounces; most of the rest of the world reads grams. This <strong>wheel weight conversion chart</strong> converts both directions across the full range - passenger car strips through 500 g truck weights - so ordering in the wrong unit never costs you a container of the wrong stock.</p>
+
+      <h2>Quick answers: grams to ounces and ounces to grams</h2>
+      <p><strong>5 grams is how many ounces?</strong> 5 g equals <strong>0.18 oz</strong>. <strong>How many ounces is 100 g?</strong> 100 g equals <strong>3.53 oz</strong>. <strong>500 g to ounces?</strong> 500 g equals <strong>17.64 oz</strong>. <strong>1.75 oz to grams?</strong> 1.75 oz equals <strong>49.61 g</strong>. <strong>1.25 oz to grams?</strong> 1.25 oz equals <strong>35.44 g</strong>. <strong>1 oz is how many grams?</strong> 1 oz equals exactly <strong>28.35 g</strong>. Below is the full chart for 5 g to 500 g and 0.25 oz to 2 oz.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Conversion</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><td>5 g to ounces</td><td>0.18 oz</td></tr>
+            <tr><td>10 g to ounces</td><td>0.35 oz</td></tr>
+            <tr><td>15 g to ounces</td><td>0.53 oz</td></tr>
+            <tr><td>20 g to ounces</td><td>0.71 oz</td></tr>
+            <tr><td>25 g to ounces</td><td>0.88 oz</td></tr>
+            <tr><td>30 g to ounces</td><td>1.06 oz</td></tr>
+            <tr><td>40 g to ounces</td><td>1.41 oz</td></tr>
+            <tr><td>50 g to ounces</td><td>1.76 oz</td></tr>
+            <tr><td>60 g to ounces</td><td>2.12 oz</td></tr>
+            <tr><td>100 g to ounces</td><td>3.53 oz</td></tr>
+            <tr><td>150 g to ounces</td><td>5.29 oz</td></tr>
+            <tr><td>200 g to ounces</td><td>7.05 oz</td></tr>
+            <tr><td>300 g to ounces</td><td>10.58 oz</td></tr>
+            <tr><td>400 g to ounces</td><td>14.11 oz</td></tr>
+            <tr><td>500 g to ounces</td><td>17.64 oz</td></tr>
+            <tr><td>0.25 oz to grams</td><td>7.09 g</td></tr>
+            <tr><td>0.50 oz to grams</td><td>14.17 g</td></tr>
+            <tr><td>0.75 oz to grams</td><td>21.26 g</td></tr>
+            <tr><td>1.00 oz to grams</td><td>28.35 g</td></tr>
+            <tr><td>1.25 oz to grams</td><td>35.44 g</td></tr>
+            <tr><td>1.50 oz to grams</td><td>42.52 g</td></tr>
+            <tr><td>1.75 oz to grams</td><td>49.61 g</td></tr>
+            <tr><td>2.00 oz to grams</td><td>56.70 g</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <figure>
         <img src="/images/articles/wheel-weight-conversion-chart.webp" alt="Wheel weight conversion chart - grams to ounces reference" loading="lazy">
@@ -1227,11 +1538,15 @@
     img: '/images/articles/commercial-truck-valve-factory-china.webp',
     imgAlt: 'V3 series brass commercial truck valves from a China factory',
     desc: 'What a commercial truck valve factory in China should offer: V3-20, TR570 and 58MS brass valve series, factory vetting checklist, OEM options and consolidated shipping.',
+    seoTitle: 'Commercial Vehicle Valve Wholesale China | OEM Truck Valve Supplier',
+    seoDescription: 'Commercial & heavy-duty truck valve wholesale from a China factory: V3-20, TR570, 58MS brass clamp-in valves, OEM / private label, MOQ and supplier vetting. Get a quote.',
+    seoKeywords: 'commercial vehicle valve wholesale china, commercial truck valve factory china, oem commercial vehicle valve supplier, truck valve wholesale china, heavy duty truck valve solutions china, truck valve supplier',
     faq: [
       { q: 'What does a commercial truck valve factory in China produce?', a: 'A specialist factory produces brass clamp-in valve families for commercial vehicles: the V3-20 series for trucks and buses, the TR570-TR574 series, the 58MS high-pressure bus valve and heavy-duty stems such as MS70-7, usually alongside passenger TR series valves from the same plant.' },
       { q: 'How do I verify a truck valve factory is real and not a trader?', a: 'Ask for production-line photos and a live video call from the workshop, request ISO 9001 certification, order samples from an actual production batch, and ask for batch dimensional check records. A real factory answers all four quickly; a trader usually hesitates on at least one.' },
       { q: 'What is the typical MOQ from a China truck valve factory?', a: 'MOQ varies by model and pack size, and most factories accept mixed-series orders - for example combining V3-20, TR570 and passenger TR414 valves in one shipment. Confirm the MOQ per model with your inquiry list.' },
       { q: 'Can a China truck valve factory do OEM branding?', a: 'Yes. Established factories offer OEM/ODM packaging with your brand, logo and barcodes, plus private label versions of standard series. OEM orders carry a higher MOQ because of the packaging tooling involved.' },
+      { q: 'Do you supply commercial vehicle valves wholesale with OEM branding?', a: 'Yes. As a commercial truck valve factory in China we supply V3-20, TR570-TR574, 58MS and MS70-7 valves wholesale in bulk cartons, with OEM / ODM and private-label packing (your brand, logo and barcodes) available. Mixed-series orders can be consolidated in one container with our wheel weights, patches and TPMS stems.' },
     ],
     content: `
       <p>Searching for a <strong>commercial truck valve factory in China</strong> returns hundreds of names, but only a fraction are real factories with their own brass machining and vulcanising lines. This guide covers what a specialist truck valve plant actually produces, why buyers source from China, and how to vet a supplier before the first container.</p>
@@ -1296,6 +1611,78 @@
     related: [
       { slug: 'wheel-weight-manufacturers', title: 'Wheel Weight Manufacturers: Global Guide', date: 'September 18, 2026', desc: 'The major manufacturers by region and how to vet a factory.', tag: 'Industry Guide' },
       { slug: 'tyre-valve-guide', title: 'Tyre Valve Types Explained', date: 'August 1, 2026', desc: 'TR series, truck & bus, and agricultural valves explained.', tag: 'Product Guide' },
+    ],
+  },
+  {
+    slug: 'large-bore-valve-manufacturers-china',
+    title: 'Large Bore Valve Manufacturers in China: TRJ650, TR1175A & Agricultural Valve Wholesale',
+    date: 'November 26, 2026',
+    dateISO: '2026-11-26',
+    tags: ['Industry Guide', 'Tyre Valves'],
+    img: '/images/products/tyre-valves/trj650-03-front-logo.webp',
+    imgAlt: 'TRJ650-03 large bore swivel valve for tractors from a China large bore valve manufacturer',
+    desc: 'A sourcing guide to large bore valve manufacturers in China: TRJ650, TR1175A and TRJ series agricultural & off-road valves, wholesale, OEM and how to vet a factory.',
+    seoTitle: 'Large Bore Valve Manufacturers China | TRJ650, TR1175A Agricultural Valve Wholesale',
+    seoDescription: 'Large bore valve manufacturers in China: TRJ650, TR1175A and TRJ series tractor & off-road valves wholesale, OEM / private label, MOQ and factory vetting. Get a quote.',
+    seoKeywords: 'large bore valve manufacturer china, large bore valve wholesale, TRJ650 valve wholesale, TR1175A valve china, agricultural valve manufacturer, tractor valve supplier, off-road valve factory',
+    faq: [
+      { q: 'What is a large bore valve?', a: 'A large bore valve is a heavy-duty tyre valve with a larger rim hole (typically 20.5mm / .812") and a bigger internal air passage, used on agricultural, tractor, off-road and construction wheels. The large bore gives faster inflation and supports liquid-ballast filling for heavy machinery.' },
+      { q: 'Which large bore valves do you manufacture?', a: 'We manufacture the TRJ650-02/TRJ650-03 large bore swivel valves (7002 core, VC6 cap), together with the TRJ618A, TRJ621A-TR623A and TR1175A heavy-duty series for agricultural machinery and off-road vehicles, all on the 20.5mm rim hole.' },
+      { q: 'Do you supply agricultural valves wholesale with OEM branding?', a: 'Yes. As a China factory we supply TRJ650, TR1175A and the TRJ family wholesale in bulk cartons with OEM / ODM and private-label packing, and they can be consolidated in the same container as our other tyre valves, wheel weights and repair products.' },
+      { q: 'How do I verify a large bore valve factory before ordering?', a: 'Request production-line photos and a live video call, confirm ISO 9001 certification, ask for batch dimensional checks on the rim hole and thread, and order samples from an actual production batch before committing to bulk.' },
+    ],
+    content: `
+      <p>If you are sourcing <strong>large bore valve manufacturers in China</strong> for tractors, agricultural machinery or off-road equipment, the TRJ650, TR1175A and TRJ families are the heavy-duty valves that keep big wheels inflated - and the right factory is what protects that supply. This guide covers what a large bore valve is, which series to specify, how to buy them wholesale from a China manufacturer, and how to vet a factory before your first order.</p>
+
+      <h2>What a large bore valve is</h2>
+      <p>A large bore valve is a heavy-duty tubeless tyre valve built for a bigger rim hole and a larger internal air passage than standard passenger or truck valves. The larger bore supports faster inflation and, on agricultural wheels, the high airflow needed to fill tyres with liquid ballast. The agricultural valves in this class use a <strong>20.5mm (.812")</strong> rim hole.</p>
+
+      <h2>The series we manufacture</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Series</th><th>Core / cap</th><th>Rim hole</th><th>Typical application</th></tr></thead>
+          <tbody>
+            <tr><td>TRJ650-02 / TRJ650-03</td><td>7002 / VC6</td><td>20.5 mm</td><td>Large bore swivel valves for tractors; the head rotates for easier inflation and liquid-ballast filling</td></tr>
+            <tr><td>TRJ618A</td><td>5/8"</td><td>20.5 mm</td><td>Heavy-duty agricultural and off-road</td></tr>
+            <tr><td>TRJ621A / TRJ622A / TRJ623A</td><td>&mdash;</td><td>20.5 mm</td><td>Large bore tubeless agricultural valves</td></tr>
+            <tr><td>TR1175A</td><td>&mdash;</td><td>20.5 mm</td><td>Extra-large off-road valve for heavy machinery</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>See the TRJ650 large bore swivel valve, TR1175A and the full TRJ series on the <a href="/products/tyre-valves/agricultural-tractors-off-road-valves/">agricultural &amp; off-road valve page</a>, or browse the wider <a href="/products/tyre-valves/">tyre valve catalogue</a>.</p>
+
+      <h2>Why buyers source large bore valves from China</h2>
+      <ul>
+        <li><strong>Series depth</strong> - the TRJ650, TRJ618A-TR623A and TR1175A families from one factory and one purchase order.</li>
+        <li><strong>Brass machining</strong> - decades of brass casting, threading and swivel-valve experience in the industrial cluster.</li>
+        <li><strong>Consolidated containers</strong> - agricultural valves ship alongside passenger TR valves, truck valves, wheel weights and repair products, cutting freight per unit.</li>
+        <li><strong>OEM at source</strong> - private label, barcodes and retail-ready packing done in the factory.</li>
+      </ul>
+
+      <h2>How to vet a large bore valve factory</h2>
+      <ol>
+        <li><strong>Production evidence</strong> - ask for workshop photos and a live video call from the machining line.</li>
+        <li><strong>Certification</strong> - ISO 9001 as the baseline; RoHS/REACH documentation where your market requires it.</li>
+        <li><strong>Batch dimensional checks</strong> - confirm how the rim hole, thread and seal are inspected per batch, because a fraction of a millimetre leaks at the rim.</li>
+        <li><strong>Real-batch samples</strong> - evaluate valves pulled from an actual production run, then order against the sample.</li>
+        <li><strong>Complete supply</strong> - valves arrive with cores and caps fitted, with cores and caps available separately as consumables.</li>
+      </ol>
+
+      <h2>Ordering wholesale with OEM options</h2>
+      <p>We supply the TRJ650, TR1175A and TRJ series factory-direct in bulk cartons with OEM / ODM and private-label packing, and mixed-series orders can be consolidated in one container. Send your model list and target quantities through the <a href="/contact/">contact form</a> for a quotation within 24 hours, or read our <a href="/news/ordering-guide/">ordering guide</a> for the full process.</p>
+
+      <div class="sources">
+        <strong>Sources</strong>
+        <ul>
+          <li>TRJ650, TR1175A and TRJ series dimensions and rim-hole fitment: Century Auto Parts published product data</li>
+          <li>Export, MOQ and OEM details: Century Auto Parts published trade information</li>
+        </ul>
+      </div>
+    `,
+    related: [
+      { slug: 'commercial-truck-valve-factory-china', title: 'Commercial Truck Valve Factory in China: Sourcing Guide for Importers', date: 'September 29, 2026', desc: 'V3-20, TR570 and 58MS brass valve series and factory vetting.', tag: 'Industry Guide' },
+      { slug: 'tyre-valve-guide', title: 'Tyre Valve Types Explained: TR Series, Truck & Bus, Agricultural', date: 'August 1, 2026', desc: 'TR series, truck & bus and agricultural valves explained.', tag: 'Product Guide' },
+      { slug: 'tyre-valve-cores', title: 'Tyre Valve Cores Explained: Types, Torque & Replacement', date: 'September 29, 2026', desc: '9002# vs 7002#, torque and large bore cores.', tag: 'Tyre Valves' },
     ],
   },
   {
@@ -2349,6 +2736,9 @@
     img: '/images/articles/wheel-weight-manufacturers.webp',
     imgAlt: 'Fe adhesive wheel weights with red tape and a 50 g clip-on wheel weight from a wheel weight manufacturer',
     desc: 'A practical global guide to wheel weight manufacturers: the major factories and brands by region, what materials and certifications they offer, and how to vet a supplier before placing a wholesale order.',
+    seoTitle: 'Wheel Weight Manufacturers & Wholesale Suppliers',
+    seoDescription: 'Wheel weight manufacturers guide: global Fe, Zn & Pb wheel balancing weight factories, bulk wheel weights wholesale, OEM & private label, MOQ and supplier vetting. Get a quote.',
+    seoKeywords: 'wheel weight manufacturers, wheel balancing weight manufacturers, wheel balancing weights suppliers, bulk wheel weights, wheel weights bulk, wheel weight wholesale, buy wheel weights wholesale, wheel weight factory china',
     faq: [
       { q: 'Who is the largest wheel weight manufacturer in the world?', a: 'WEGMANN automotive in Germany is generally regarded as the largest family-owned wheel weight producer, supplying both OE carmakers and the aftermarket through its Perfect Equipment and Hofmann Power Weight operations. 3M and Hennessy Industries are the other major US-based names.' },
       { q: 'Which countries produce the most wheel balancing weights?', a: 'Germany leads the premium OE segment, the United States has a strong domestic aftermarket industry, and China is the largest production base by volume, supplying Fe, Zn and Pb weights in bulk to distributors worldwide.' },
@@ -2356,6 +2746,7 @@
       { q: 'What certifications should a wheel weight manufacturer have?', a: 'ISO 9001 is the baseline for any factory. For Europe, ask for RoHS and REACH compliance documents; for OE supply, IATF 16949. A quality manufacturer should also provide weight tolerance reports and salt-spray test results for coatings.' },
       { q: 'What MOQ do wheel weight manufacturers usually require?', a: 'It varies widely. Chinese export manufacturers typically offer the most flexible MOQs, often from a few hundred kilograms or a small pallet mixed across SKUs, while Western suppliers usually sell by carton or pallet. Samples at nominal cost are standard practice.' },
       { q: 'How can I verify a wheel weight manufacturer before ordering?', a: 'Verify the business licence and factory address, request ISO certificates and test reports, order pre-production samples, and arrange a third-party inspection (SGS, BV or TUV) before shipment. For larger orders, an on-site audit is worth the cost.' },
+      { q: 'Can I buy wheel weights wholesale in bulk with a low MOQ?', a: 'Yes. We are a wheel weight manufacturer in Hebei, China, and we sell Fe, Zn and Pb adhesive and clip-on weights in both gram and OZ series from 5g, wholesale in bulk cartons. MOQs are flexible with mixed-SKU orders, and OEM / private label packing with your own branding is available. Send your size list for a quote.' },
     ],
     content: `
       <p>Wheel balancing weights are one of the highest-consumption products in any tyre workshop, which makes the choice of <strong>wheel weight manufacturer</strong> a strategic decision for distributors and wholesalers. This guide maps the major manufacturers by region, explains what separates a good factory from a bad one, and gives you a practical vetting checklist before you commit to a bulk order.</p>
