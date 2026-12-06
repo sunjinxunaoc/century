@@ -434,6 +434,9 @@ Languages: [English](https://centurymanufacture.com/), [Spanish](https://century
     - [EU-Style Mushroom Plug with PLYs](https://centurymanufacture.com/products/mushroom-patch-plug/eu-style-mushroom-plug-with-plys/)
 
 ## News & Guides
+- [PVR40 vs PVR50 vs PVR70 Valve Stems: Sizes, Angles & Fitment](https://centurymanufacture.com/news/pvr40-vs-pvr50-vs-pvr70-valve-stems/): Compare PVR40, PVR50 and PVR70 motorcycle valve stems by rim hole, bend angle and clearance, with a practical checklist for replacement and bulk orders.
+- [TR552 Valve Stem: Dimensions, Rim Fitment & Buying Checklist](https://centurymanufacture.com/news/tr552-valve-stem-guide/): A practical TR552 valve stem guide covering the 32 mm A dimension, 9.7 mm catalogue rim hole, clamp-in construction and checks for truck valve sourcing.
+- [TRJ650-03 Valve Stem: Dimensions, Applications & Ordering Guide](https://centurymanufacture.com/news/trj650-03-valve-stem-guide/): Understand TRJ650-03 dimensions, its 80° bend and 20.5 mm rim hole, with related-model comparisons and ordering checks for agricultural and off-road wheels.
 - [EPDM vs Natural Rubber Tyre Valves: Which Lasts Longer?](https://centurymanufacture.com/news/epdm-vs-natural-rubber-tyre-valves/): EPDM vs natural rubber tyre valves compared: ozone, UV, heat and sealing performance, and how the material affects the life of TR412, TR413, TR414 and TR415 rubber valves.
 - [Tyre Patch vs Mushroom Plug: Which Repair Should You Choose?](https://centurymanufacture.com/news/patch-vs-mushroom-plug/): Tyre patch or mushroom plug? Both give a permanent repair, but they suit different punctures. A plain-language guide for drivers and workshop technicians on picking the right tyre repair - and what to ask before you pay.
 - [Fe (Steel) Wheel Weights Guide: Sizes, Finishes & Buying Tips](https://centurymanufacture.com/news/fe-wheel-weights/): Fe (steel) wheel weights explained: how the Fe 10 metal and Fe 5 metal models read, what sizes are available from 5g to 60g plus 1/4oz OZ series, galvanized, gray and black coated finishes, and how to buy steel adhesive and clip-on weights in bulk.
@@ -475,13 +478,13 @@ Languages: [English](https://centurymanufacture.com/), [Spanish](https://century
 - [Mushroom Patch Plug vs Seal String: Which Repair Is Best?](https://centurymanufacture.com/news/mushroom-plug-vs-seal-string/): Mushroom patch plug vs seal string compared: permanent versus temporary repair, when to use each, and how to combine them safely.
 
 ## Topics
+- [Product Guide (16 articles)](https://centurymanufacture.com/news/tag/product-guide/)
 - [Wheel Weights (15 articles)](https://centurymanufacture.com/news/tag/wheel-weights/)
-- [Product Guide (14 articles)](https://centurymanufacture.com/news/tag/product-guide/)
+- [Tyre Valves (13 articles)](https://centurymanufacture.com/news/tag/tyre-valves/)
 - [Industry Guide (12 articles)](https://centurymanufacture.com/news/tag/industry-guide/)
-- [Tyre Valves (10 articles)](https://centurymanufacture.com/news/tag/tyre-valves/)
 - [Repairs (7 articles)](https://centurymanufacture.com/news/tag/repairs/)
 - [Tyre Patch (6 articles)](https://centurymanufacture.com/news/tag/tyre-patch/)
-- [Comparison (4 articles)](https://centurymanufacture.com/news/tag/comparison/)
+- [Comparison (5 articles)](https://centurymanufacture.com/news/tag/comparison/)
 - [Maintenance (2 articles)](https://centurymanufacture.com/news/tag/maintenance/)
 - [TPMS (2 articles)](https://centurymanufacture.com/news/tag/tpms/)
 - [Trade (2 articles)](https://centurymanufacture.com/news/tag/trade/)
