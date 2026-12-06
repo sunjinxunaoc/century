@@ -1,6 +1,237 @@
 ﻿export const articles = [
 
   {
+    slug: 'pvr40-vs-pvr50-vs-pvr70-valve-stems',
+    coverFit: 'contain',
+    title: 'PVR40 vs PVR50 vs PVR70 Valve Stems: Sizes, Angles & Fitment',
+    seoTitle: 'PVR40 vs PVR50 vs PVR70 Valve Stems: Size & Fitment Guide',
+    date: 'November 30, 2026',
+    dateISO: '2026-11-30',
+    tags: ['Comparison', 'Tyre Valves'],
+    img: '/images/products/tyre-valves/pvr70-front-logo.webp',
+    imgAlt: 'PVR70 rubber-base bent motorcycle tyre valve from the Century Auto Parts PVR range',
+    desc: 'Compare PVR40, PVR50 and PVR70 motorcycle valve stems by rim hole, bend angle and clearance, with a practical checklist for replacement and bulk orders.',
+    seoDescription: 'PVR40 vs PVR50 vs PVR70: compare 8.3–9, 9.5–10 and 11.5 mm rim holes, 45°/90° options, pressure limits and motorcycle valve fitment checks.',
+    seoKeywords: 'PVR40 vs PVR50 vs PVR70, PVR40 valve stem, PVR50 valve stem, PVR70 valve stem, motorcycle tyre valve, bent tyre valve, PVR valve rim hole size',
+    faq: [
+      { q: 'What is the main difference between PVR40, PVR50 and PVR70?', a: 'In the Century Auto Parts catalogue, the specified rim holes are 8.3–9 mm for PVR40, 9.5–10 mm for PVR50 and 11.5 mm for PVR70. All three have listed 45° and 90° bend options. Confirm the exact variant and wheel requirements before ordering.' },
+      { q: 'Can I replace a PVR40 with a PVR70?', a: 'Do not substitute them just because their bent stems look similar. Their listed rim-hole sizes differ, so the sealing base must be matched to the wheel. Check the wheel specification and the valve drawing.' },
+      { q: 'Should I choose a 45-degree or a 90-degree motorcycle valve?', a: 'Choose the angle that allows an inflation chuck to attach while maintaining clearance from the wheel, brake and other nearby parts. Neither angle is automatically suitable for every motorcycle or scooter.' },
+      { q: 'What is the pressure rating of these PVR valves?', a: 'Our current PVR40, PVR50 and PVR70 listings specify a maximum of 65 psi. This is a valve limit, not a recommended tyre inflation pressure. Confirm the supplied variant and follow the vehicle, tyre and wheel requirements.' },
+      { q: 'Where does PVR60 fit into the range?', a: 'Our catalogue lists PVR60 for 10–10.5 mm rim holes, with 45°/90° bend options and a maximum of 65 psi. It is a separate fitment option, not a universal substitute for PVR50 or PVR70.' },
+    ],
+    content: `
+      <p><strong>The main difference between PVR40, PVR50 and PVR70 valve stems in our catalogue is the rim-hole size:</strong> PVR40 is listed for 8.3–9 mm, PVR50 for 9.5–10 mm and PVR70 for 11.5 mm. All three are rubber-base tubeless motorcycle valves with 45° and 90° bend options. Start with the wheel's valve-hole specification, then check the stem angle and available clearance.</p>
+      <p>A bent valve can make inflation easier on a compact motorcycle or scooter wheel, but a similar appearance does not establish compatibility. This guide compares the published Century Auto Parts specifications and explains what to confirm before selecting a replacement or building a wholesale assortment.</p>
+
+      <h2>PVR40 vs PVR50 vs PVR70: comparison table</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Model</th><th>Listed rim hole</th><th>Bend options</th><th>Listed maximum pressure</th><th>Construction / supply</th></tr></thead>
+        <tbody>
+          <tr><td><a href="/products/tyre-valves/pvr40-motorcycle-valve/">PVR40</a></td><td>8.3–9 mm</td><td>45° / 90°</td><td>65 psi</td><td>Rubber-base tubeless; core and cap included</td></tr>
+          <tr><td><a href="/products/tyre-valves/pvr50-motorcycle-valve/">PVR50</a></td><td>9.5–10 mm</td><td>45° / 90°</td><td>65 psi</td><td>Rubber-base tubeless; core and cap included</td></tr>
+          <tr><td><a href="/products/tyre-valves/pvr70-motorcycle-valve/">PVR70</a></td><td>11.5 mm</td><td>45° / 90°</td><td>65 psi</td><td>Rubber-base tubeless; core and cap included</td></tr>
+        </tbody>
+      </table></div>
+      <p>These are catalogue specifications for our range. A listed range does not replace the dimensional drawing, manufacturing tolerances or approval for a particular wheel. The model numbers do not mean 40, 50 or 70 mm hole diameters.</p>
+
+      <h2>Choose the sealing fit before the stem angle</h2>
+      <p>The rubber base must match the wheel's valve opening and sealing profile. Read the wheel manufacturer's specification or have the opening checked during tyre service. The outside diameter of an old rubber base is not the same measurement as the rim-hole diameter.</p>
+      <p>Do not choose PVR70 simply because it is the largest model number, or force a valve into a mismatched opening. For an uncertain fitment, send the wheel specification, clear photographs and the existing part reference for review. Also confirm the rim thickness and seating profile against the proposed valve drawing.</p>
+
+      <h2>45° vs 90°: check access and clearance</h2>
+      <p>A 90° option turns the inflation connection further away from the base axis; a 45° option offers a different approach angle. Which works better depends on the wheel design and the space available for the air chuck.</p>
+      <ul>
+        <li><strong>Inflation access:</strong> can the intended chuck attach fully without pulling the stem sideways?</li>
+        <li><strong>Wheel clearance:</strong> check the stem and cap against nearby brake, hub and wheel components.</li>
+        <li><strong>Stem envelope:</strong> request the drawing to confirm height and reach as well as bend angle.</li>
+        <li><strong>Assembly approval:</strong> follow the wheel or vehicle manufacturer's restrictions on valve type and orientation.</li>
+      </ul>
+      <p>A bent stem's convenience does not make it suitable for every speed, load or wheel application. Confirm suitability for the intended vehicle rather than relying only on a motorcycle or scooter category label.</p>
+
+      <h2>Understand the 65 psi catalogue limit</h2>
+      <p>The current listings specify a maximum of 65 psi for these three models. That number is <strong>not a target inflation pressure</strong>. Use the vehicle's specified inflation pressure and confirm that the valve, tyre and wheel are suitable for the operating conditions. If the application requires a higher rating, request an appropriately rated valve instead of assuming another PVR model will solve it.</p>
+
+      <h2>What about PVR60?</h2>
+      <p>The same range includes <a href="/products/tyre-valves/pvr60-motorcycle-valve/">PVR60</a>, listed for 10–10.5 mm rim holes with 45°/90° options and a maximum of 65 psi. Keep it as a distinct stock item. Grouping PVR40, PVR50, PVR60 and PVR70 under a single unlabelled bin makes fitment mistakes more likely.</p>
+
+      <h2>Wholesale ordering checklist</h2>
+      <ol>
+        <li>State the model, required rim-hole specification and selected bend angle.</li>
+        <li>Approve a drawing showing the base, stem height, reach and sealing dimensions.</li>
+        <li>Confirm the pressure rating and suitability for the intended wheel application.</li>
+        <li>Specify rubber compound, core, cap and packaging requirements.</li>
+        <li>Request labelled samples for fitment and leak checks before approving a bulk order.</li>
+        <li>Keep model and angle identification on the cartons and inner packs.</li>
+      </ol>
+      <p>For a quotation, send your model mix, quantities, bend options and wheel specifications through our <a href="/contact/">contact page</a>. Browse the individual PVR product pages above for the current catalogue details, or use our <a href="/news/tyre-valve-sizes-dimensions/">tyre valve dimensions guide</a> to compare other valve families.</p>
+      <div class="sources"><strong>Specification sources</strong><p>Century Auto Parts PVR40, PVR50, PVR60 and PVR70 product listings linked above, reviewed November 30, 2026. Confirm the final supplied variant against its approved drawing.</p></div>
+    `,
+    related: [
+      { slug: 'tyre-valve-sizes-dimensions', title: 'Tyre Valve Sizes & Dimensions Chart', date: 'September 28, 2026', desc: 'How to read valve dimensions and compare the TR, PVR and truck ranges.', tag: 'Product Guide' },
+      { slug: 'tr413-vs-tr414-tyre-valve', title: 'TR413 vs TR414 Tyre Valves', date: 'September 24, 2026', desc: 'Compare passenger-car valve lengths, rim holes and fitment.', tag: 'Comparison' },
+    ],
+  },
+  {
+    slug: 'tr552-valve-stem-guide',
+    coverFit: 'contain',
+    title: 'TR552 Valve Stem: Dimensions, Rim Fitment & Buying Checklist',
+    seoTitle: 'TR552 Valve Stem Guide: 32 mm Straight Clamp-In Valve',
+    date: 'November 30, 2026',
+    dateISO: '2026-11-30',
+    tags: ['Product Guide', 'Tyre Valves'],
+    img: '/images/products/tyre-valves/tr552-front-logo.webp',
+    imgAlt: 'Century Auto Parts TR552 nickel-plated brass straight clamp-in tyre valve',
+    desc: 'A practical TR552 valve stem guide covering the 32 mm A dimension, 9.7 mm catalogue rim hole, clamp-in construction and checks for truck valve sourcing.',
+    seoDescription: 'TR552 valve stem guide: nickel-plated brass, straight clamp-in design, A=32 mm and a listed 9.7 mm rim hole. Compare sizes and check fitment before ordering.',
+    seoKeywords: 'TR552 valve stem, TR552 clamp-in valve, TR552 dimensions, TR552 rim hole, truck tyre valve stem, TR552 vs TR553',
+    faq: [
+      { q: 'What is a TR552 valve stem?', a: 'The Century Auto Parts TR552 is a nickel-plated brass clamp-in tyre valve with a straight stem, a listed A dimension of 32 mm and a catalogue rim-hole diameter of 9.7 mm. It is offered in our truck and bus valve range.' },
+      { q: 'What rim hole does the TR552 fit?', a: 'Our metric catalogue lists a 9.7 mm rim hole. Confirm the required hole diameter, tolerance, rim thickness and sealing profile against the wheel specification and valve drawing. Do not assume compatibility from an approximate inch conversion.' },
+      { q: 'How does TR552 differ from TR553?', a: 'Our catalogue lists straight TR552 with A=32 mm and straight TR553 with A=58.5 mm. Both list the same 9.7 mm rim hole, but their different reach can affect chuck access and clearance.' },
+      { q: 'What installation torque should I use for TR552?', a: 'Use the installation specification supplied for the exact valve and wheel assembly. Our current product listing does not publish a torque value; request it with the drawing rather than applying a generic metal-valve torque.' },
+      { q: 'What is the TR552 pressure rating?', a: 'The current Century Auto Parts TR552 listing does not state a pressure rating. Confirm the rating for the supplied assembly and intended service before ordering or installation.' },
+    ],
+    content: `
+      <p><strong>Our TR552 valve stem is a straight, nickel-plated brass clamp-in valve with a catalogue A dimension of 32 mm and a listed rim hole of 9.7 mm.</strong> It is part of the Century Auto Parts truck and bus valve range. Selecting it requires more than matching the TR number: check the wheel opening, sealing seat, rim thickness and space for the inflation chuck.</p>
+      <p>This guide explains the published dimensions, compares nearby models and gives buyers a checklist for approving the correct assembly. For product availability and the full series table, see the <a href="/products/tyre-valves/tr552-clamp-in-valve/">TR552 clamp-in valve product page</a>.</p>
+
+      <h2>TR552 specifications at a glance</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Item</th><th>Century catalogue specification</th><th>What to verify</th></tr></thead>
+        <tbody>
+          <tr><td>Model</td><td>TR552</td><td>Match the complete part reference</td></tr>
+          <tr><td>Construction</td><td>Nickel-plated brass, clamp-in</td><td>Sealing hardware and wheel-seat compatibility</td></tr>
+          <tr><td>Stem shape</td><td>Straight</td><td>Access for the intended inflation chuck</td></tr>
+          <tr><td>A dimension</td><td>32 mm</td><td>Use the drawing's measurement reference</td></tr>
+          <tr><td>Listed rim hole</td><td>9.7 mm</td><td>Hole tolerance, rim thickness and sealing profile</td></tr>
+          <tr><td>Included parts</td><td>Core and cap</td><td>Confirm the complete sealing hardware supplied</td></tr>
+          <tr><td>Pressure / installation torque</td><td>Not stated in the current listing</td><td>Request specifications for the exact assembly</td></tr>
+        </tbody>
+      </table></div>
+      <p>Use the metric dimensions here as catalogue references, not a substitute for an approved engineering drawing. In particular, do not treat an approximate inch designation as an exact conversion or a fitment tolerance.</p>
+
+      <h2>What does the 32 mm dimension tell you?</h2>
+      <p>The product table labels the TR552 length as <strong>A=32 mm</strong>. Keep that reference when discussing the part with a supplier: exposed reach, overall assembly length and a drawing's A dimension can describe different measurements. Request a dimensioned drawing if the available space is tight.</p>
+      <p>A shorter straight stem may suit a wheel with accessible inflation space. It can be unsuitable when the chuck cannot reach the connection or when the surrounding wheel geometry obstructs it. Check the actual wheel layout before choosing a longer or bent model.</p>
+
+      <h2>TR552 vs TR553 and other straight options</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Model</th><th>Listed A dimension</th><th>Stem</th><th>Listed rim hole</th></tr></thead>
+        <tbody>
+          <tr><td>TR552</td><td>32 mm</td><td>Straight</td><td>9.7 mm</td></tr>
+          <tr><td>TR553</td><td>58.5 mm</td><td>Straight</td><td>9.7 mm</td></tr>
+          <tr><td>TR554</td><td>73 mm</td><td>Straight</td><td>9.7 mm</td></tr>
+          <tr><td>TR555</td><td>89 mm</td><td>Straight</td><td>9.7 mm</td></tr>
+          <tr><td>TR556</td><td>108.5 mm</td><td>Straight</td><td>9.7 mm</td></tr>
+          <tr><td>TR557</td><td>119.5 mm</td><td>Straight</td><td>9.7 mm</td></tr>
+        </tbody>
+      </table></div>
+      <p>The series also lists bent variants, including TR553C, TR553D and TR553E at 45°, 60° and 75° respectively. A shared hole specification does not make these assemblies interchangeable: stem reach, angle and clearance must also match the wheel. Use the complete series drawing when comparing alternatives.</p>
+
+      <h2>Clamp-in fitment: what the wheel must provide</h2>
+      <p>A clamp-in valve uses retaining hardware to secure the valve and compress its seal at the wheel opening. It should not be selected or fitted as though it were a rubber snap-in valve. The sealing surface, hole geometry and permitted rim thickness all matter.</p>
+      <ul>
+        <li><strong>Wheel opening:</strong> confirm the specified diameter and tolerance, not just a rough measurement.</li>
+        <li><strong>Sealing seat:</strong> check for damage, corrosion or an unsuitable profile during tyre service.</li>
+        <li><strong>Hardware:</strong> verify that the seal, washer and retaining arrangement match the approved assembly.</li>
+        <li><strong>Clearance:</strong> allow access for inflation and keep the stem clear of adjacent components.</li>
+      </ul>
+      <p>Follow the wheel and valve manufacturer's installation procedure. Request the exact tightening torque and pressure rating, use the specified sealing parts, and have the completed assembly checked for leaks. A guessed torque can leave the seal loose or damage it.</p>
+
+      <h2>Buying checklist for importers and fleet suppliers</h2>
+      <p>Send the supplier the TR552 reference, required quantity, wheel specification and any existing drawing or sample reference. Ask the quotation to identify the nickel-plated brass construction, A=32 mm dimension, rim-hole requirement, included core and cap, and sealing hardware.</p>
+      <p>Before a bulk order, agree on the drawing revision, operating pressure requirement, installation instructions, sample approval and packaging labels. Where inspection is required, define dimensional, thread, finish and leak-test acceptance criteria in advance. Do not infer a particular corrosion-test result from nickel plating alone.</p>
+      <p><a href="/contact/">Contact Century Auto Parts</a> with your wheel details for a TR552 quotation and specification confirmation. For a broader comparison, read our <a href="/news/tyre-valve-sizes-dimensions/">valve sizes guide</a> and <a href="/news/commercial-truck-valve-factory-china/">truck valve sourcing guide</a>.</p>
+      <div class="sources"><strong>Specification source</strong><p>Century Auto Parts <a href="/products/tyre-valves/tr552-clamp-in-valve/">TR552 product listing and TR552–TR557 series table</a>, reviewed November 30, 2026. Final fitment, pressure and torque require the approved valve and wheel specifications.</p></div>
+    `,
+    related: [
+      { slug: 'v3-20-4-valve-stem', title: 'V3-20-4 Valve Stem Buying Guide', date: 'November 20, 2026', desc: 'Compare a different clamp-in truck and bus valve family.', tag: 'Product Guide' },
+      { slug: 'trj650-03-valve-stem-guide', title: 'TRJ650-03 Valve Stem Guide', date: 'November 30, 2026', desc: 'Dimensions and selection checks for a large-bore agricultural valve.', tag: 'Product Guide' },
+    ],
+  },
+  {
+    slug: 'trj650-03-valve-stem-guide',
+    coverFit: 'contain',
+    title: 'TRJ650-03 Valve Stem: Dimensions, Applications & Ordering Guide',
+    seoTitle: 'TRJ650-03 Valve Stem Guide: 80° Large-Bore Swivel Valve',
+    date: 'November 30, 2026',
+    dateISO: '2026-11-30',
+    tags: ['Product Guide', 'Tyre Valves'],
+    img: '/images/products/tyre-valves/trj650-03-front-logo.webp',
+    imgAlt: 'Century Auto Parts TRJ650-03 brass large-bore swivel tyre valve with bent stem',
+    desc: 'Understand TRJ650-03 dimensions, its 80° bend and 20.5 mm rim hole, with related-model comparisons and ordering checks for agricultural and off-road wheels.',
+    seoDescription: 'TRJ650-03 valve guide: 80° large-bore swivel stem, A=27 mm, B=79 mm and 20.5 mm rim hole. Compare related models and confirm agricultural wheel fitment.',
+    seoKeywords: 'TRJ650-03, TRJ650-03 valve stem, large bore swivel valve, tractor tyre valve, agricultural valve, TRJ650 dimensions, TRJ650-02 vs TRJ650-03',
+    faq: [
+      { q: 'What are the TRJ650-03 dimensions?', a: 'Our TRJ650-03 listing specifies A=27 mm, B=79 mm, an 80° bend and a 20.5 mm rim hole. Read A and B against the approved drawing rather than treating either measurement as the overall assembly length.' },
+      { q: 'What is TRJ650-03 used for?', a: 'Century Auto Parts offers it as a large-bore brass swivel tyre valve for tractors, agricultural machinery and off-road applications. Suitability still depends on the wheel opening, sealing arrangement, clearance and operating requirements.' },
+      { q: 'Are TRJ650-02 and TRJ650-03 the same?', a: 'Our combined listing groups TRJ650-02/03 under reference V5.04.1 and lists a 20.5 mm rim hole, 7002 core and VC6 cap. That listing does not establish that every detail is identical. Confirm the suffix, drawing and supplied components before substituting one for the other.' },
+      { q: 'Does TRJ650-03 fit every tractor wheel?', a: 'No. A tractor application label does not establish fitment. Check the specified valve opening, rim thickness, sealing profile, stem reach and bend, and the wheel manufacturer’s requirements.' },
+      { q: 'Can TRJ650-03 be used for liquid ballast?', a: 'Our combined TRJ650-02/03 listing describes liquid ballast filling. Confirm compatibility of the exact valve, seals, filling equipment and wheel with the proposed ballast fluid before use; the listing does not specify compatibility with every fluid.' },
+    ],
+    content: `
+      <p><strong>The Century Auto Parts TRJ650-03 is a large-bore brass swivel tyre valve with an 80° bend, A=27 mm, B=79 mm and a listed 20.5 mm rim hole.</strong> It is offered for tractors, agricultural machinery and off-road wheels. The model is a starting point for selection; the wheel drawing and complete valve assembly determine whether it fits.</p>
+      <p>This guide covers the published dimensions, related TRJ models and the details buyers should confirm before ordering. The <a href="/products/tyre-valves/trj650-03-valve/">TRJ650-03 product page</a> carries the current specification table and product images.</p>
+
+      <h2>TRJ650-03 specifications</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Item</th><th>Published specification</th></tr></thead>
+        <tbody>
+          <tr><td>Model</td><td>TRJ650-03</td></tr>
+          <tr><td>Type</td><td>Large-bore brass swivel valve</td></tr>
+          <tr><td>A dimension</td><td>27 mm</td></tr>
+          <tr><td>B dimension</td><td>79 mm</td></tr>
+          <tr><td>Bend angle</td><td>80°</td></tr>
+          <tr><td>Listed rim hole</td><td>20.5 mm</td></tr>
+          <tr><td>Base / seal</td><td>Hexagonal base with rubber grommet seal</td></tr>
+          <tr><td>Pressure / installation torque</td><td>Not stated in the current listing; request for the supplied assembly</td></tr>
+        </tbody>
+      </table></div>
+      <p>The product description identifies A as the base height and B as the stem length. Use the drawing to confirm the measurement endpoints, sealing dimensions and clearances. Do not add A and B together to estimate overall length on an angled assembly.</p>
+
+      <h2>Why bore size, bend and reach matter</h2>
+      <p>A large-bore valve provides a different air passage and service connection from a conventional passenger-car valve. The available flow also depends on the installed core, chuck, hose and supply equipment. The catalogue does not publish a measured inflation-time advantage, so do not select it on an assumed speed multiplier.</p>
+      <p>The 80° bend and 79 mm B dimension place the connection away from the base. Check whether the inflation or servicing tool can attach without straining the stem, and whether the cap and stem remain clear of the wheel and nearby components. For swivel positioning, follow the assembly instructions; do not assume that the stem may be turned freely after installation.</p>
+
+      <h2>Compare TRJ650-03 with nearby models</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Model</th><th>A</th><th>B</th><th>Bend</th><th>Listed rim hole</th></tr></thead>
+        <tbody>
+          <tr><td>TRJ650-03</td><td>27 mm</td><td>79 mm</td><td>80°</td><td>20.5 mm</td></tr>
+          <tr><td>TRJ651-03</td><td>32 mm</td><td>119 mm</td><td>90°</td><td>20.5 mm</td></tr>
+          <tr><td>TRJ653-03</td><td>27 mm</td><td>64 mm</td><td>80°</td><td>20.5 mm</td></tr>
+          <tr><td>TRJ654-03</td><td>27 mm</td><td>79 mm</td><td>60°</td><td>20.5 mm</td></tr>
+          <tr><td>TRJ657-03</td><td>27 mm</td><td>102 mm</td><td>80°</td><td>20.5 mm</td></tr>
+        </tbody>
+      </table></div>
+      <p>These examples show why the hole size alone is insufficient. TRJ654-03 shares the listed A and B dimensions of TRJ650-03 but has a different bend. TRJ653-03 has the same listed bend and A dimension but a shorter B dimension. Compare drawings before treating either as a replacement.</p>
+
+      <h2>TRJ650-02 vs TRJ650-03: confirm the complete specification</h2>
+      <p>Our <a href="/products/tyre-valves/trj650-02-trj650-03-large-bore-swivel-valve/">combined TRJ650-02/TRJ650-03 listing</a> groups the models under reference V5.04.1 and specifies a 20.5 mm rim hole, 7002 core and VC6 cap. It does not provide a separate dimensional comparison between the two suffixes.</p>
+      <p>If your purchase order calls for TRJ650-03, retain that complete designation and approve its drawing and components. Do not accept a substitution solely because another part appears in the same catalogue row. Ask the supplier to identify any differences in the base, stem, seal, core and cap.</p>
+
+      <h2>Agricultural service and liquid ballast questions</h2>
+      <p>The combined listing describes liquid ballast filling, but it does not specify compatibility with every ballast fluid. Tell the supplier which fluid and filling equipment will be used, and confirm the required valve, seal and wheel compatibility. A general agricultural application description is not a chemical-resistance specification.</p>
+      <p>For air or ballast service, the current product listing does not state a maximum pressure or tightening torque. Request those limits for the exact assembly and follow the wheel manufacturer's service procedure. Installation and leak checking should be carried out by a qualified tyre service professional using the specified hardware and tools.</p>
+
+      <h2>What to send with a bulk enquiry</h2>
+      <ul>
+        <li><strong>Part reference:</strong> TRJ650-03, required quantity and any existing OEM or supplier reference.</li>
+        <li><strong>Drawing:</strong> A=27 mm, B=79 mm, 80° bend, and the wheel opening and sealing-seat requirements.</li>
+        <li><strong>Service conditions:</strong> wheel application, required operating pressure and air or specified ballast-fluid service.</li>
+        <li><strong>Components:</strong> approved base, grommet, retaining hardware, core and cap.</li>
+        <li><strong>Acceptance:</strong> drawing revision, sample fitment approval, agreed leak and dimensional checks, and carton labels.</li>
+      </ul>
+      <p>Send your wheel specification or existing part drawing through our <a href="/contact/">contact page</a> for a quotation and assembly confirmation. For the wider range, see our <a href="/news/large-bore-valve-manufacturers-china/">large-bore valve sourcing guide</a> and <a href="/news/tyre-valve-cores/">valve core guide</a>.</p>
+      <div class="sources"><strong>Specification sources</strong><p>Century Auto Parts <a href="/products/tyre-valves/trj650-03-valve/">TRJ650-03 dimensional listing</a> and <a href="/products/tyre-valves/trj650-02-trj650-03-large-bore-swivel-valve/">combined TRJ650-02/03 component listing</a>, reviewed November 30, 2026. Final suitability requires the approved valve and wheel specifications.</p></div>
+    `,
+    related: [
+      { slug: 'large-bore-valve-manufacturers-china', title: 'Large Bore Valve Sourcing Guide', date: 'November 26, 2026', desc: 'TRJ650 and agricultural valve sourcing checks for importers.', tag: 'Industry Guide' },
+      { slug: 'tr552-valve-stem-guide', title: 'TR552 Valve Stem Guide', date: 'November 30, 2026', desc: 'Dimensions and fitment checks for a straight clamp-in truck valve.', tag: 'Product Guide' },
+    ],
+  },
+  {
     slug: 'epdm-vs-natural-rubber-tyre-valves',
     title: 'EPDM vs Natural Rubber Tyre Valves: Which Lasts Longer?',
     seoTitle: 'EPDM vs Natural Rubber Tyre Valves: Which Lasts Longer?',

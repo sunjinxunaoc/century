@@ -42,6 +42,7 @@ import msCategories from './ms/categories'
 import msProducts from './ms/products'
 import msArticles from './ms/articles'
 import { tr161Translations } from './tr161-translations'
+import { valveGuideTranslations } from './valve-guide-translations'
 import { clipOnSupplements } from './clip-on-supplements'
 import { localePath, stripLocale } from '../i18n'
 
@@ -53,6 +54,10 @@ const ARTICLE_TRANSLATIONS = { es: esArticles, ar: arArticles, de: deArticles, p
 
 for (const [locale, article] of Object.entries(tr161Translations)) {
   ARTICLE_TRANSLATIONS[locale].articles['tr161-valve-stem'] = article
+}
+
+for (const [locale, articles] of Object.entries(valveGuideTranslations)) {
+  Object.assign(ARTICLE_TRANSLATIONS[locale].articles, articles)
 }
 
 for (const [locale, supplement] of Object.entries(clipOnSupplements)) {

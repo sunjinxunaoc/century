@@ -12,8 +12,8 @@ const tagLabel = (name) => getTagName(name, locale.value)
 
 <template>
   <div class="card reveal flex flex-col">
-    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
-      <img :src="article.img" :alt="article.title" width="800" height="450" loading="lazy" decoding="async" class="w-full h-full object-cover">
+    <div class="aspect-[4/3] overflow-hidden" :class="article.coverFit === 'contain' ? 'bg-white' : 'bg-gray-100'">
+      <img :src="article.img" :alt="article.imgAlt || article.title" :width="article.coverFit === 'contain' ? 1200 : 800" :height="article.coverFit === 'contain' ? 1200 : 450" loading="lazy" decoding="async" class="w-full h-full" :class="article.coverFit === 'contain' ? 'object-contain' : 'object-cover'">
     </div>
     <div class="p-5 flex flex-col flex-1">
       <div class="flex flex-wrap gap-1.5 mb-2">

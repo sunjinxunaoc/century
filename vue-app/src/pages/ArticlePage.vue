@@ -13,9 +13,16 @@ const { t, locale, p } = useI18n()
 
 const article = computed(() => findArticle(route.params.slug, locale.value))
 const coverUsesNativeRatio = computed(() => article.value?.slug === 'epdm-vs-natural-rubber-tyre-valves')
+const coverContainsImage = computed(() => article.value?.coverFit === 'contain')
+const coverImageClass = computed(() => coverContainsImage.value
+  ? 'aspect-[4/3] object-contain bg-white'
+  : coverUsesNativeRatio.value ? 'aspect-video object-cover' : 'aspect-[21/9] object-cover')
 
 // Product page each article's cover image links to
 const productLinks = {
+  'pvr40-vs-pvr50-vs-pvr70-valve-stems': '/products/tyre-valves/pvr70-pvr60-pvr50-pvr40-valve-stem/',
+  'tr552-valve-stem-guide': '/products/tyre-valves/tr552-clamp-in-valve/',
+  'trj650-03-valve-stem-guide': '/products/tyre-valves/trj650-03-valve/',
   'tyre-valve-cores': '/products/tyre-valves/passenger-car-light-truck-valves/',
   'tyre-valve-caps': '/products/tyre-valves/',
   'tyre-valve-sizes-dimensions': '/products/tyre-valves/',
@@ -146,10 +153,10 @@ useHead(() => {
 
         <div class="rounded-lg overflow-hidden shadow-card mb-10">
           <RouterLink v-if="coverLink" :to="coverLink" :aria-label="t('home.hero.shopBanner', { name: article.imgAlt })" class="block group relative">
-            <img :src="article.img" :alt="article.imgAlt" :width="coverUsesNativeRatio ? 1672 : 1600" :height="coverUsesNativeRatio ? 941 : 686" fetchpriority="high" decoding="async" class="w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" :class="coverUsesNativeRatio ? 'aspect-video' : 'aspect-[21/9]'">
+            <img :src="article.img" :alt="article.imgAlt" :width="coverContainsImage ? 1200 : coverUsesNativeRatio ? 1672 : 1600" :height="coverContainsImage ? 1200 : coverUsesNativeRatio ? 941 : 686" fetchpriority="high" decoding="async" class="w-full transition-transform duration-500" :class="[coverImageClass, { 'group-hover:scale-[1.02]': !coverContainsImage }]">
             <span class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 bg-[#FF6B00] text-white text-sm font-medium px-4 py-2 rounded-md shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">{{ t('common.shopProducts') }} &rarr;</span>
           </RouterLink>
-          <img v-else :src="article.img" :alt="article.imgAlt" :width="coverUsesNativeRatio ? 1672 : 1600" :height="coverUsesNativeRatio ? 941 : 686" fetchpriority="high" decoding="async" class="w-full object-cover" :class="coverUsesNativeRatio ? 'aspect-video' : 'aspect-[21/9]'">
+          <img v-else :src="article.img" :alt="article.imgAlt" :width="coverContainsImage ? 1200 : coverUsesNativeRatio ? 1672 : 1600" :height="coverContainsImage ? 1200 : coverUsesNativeRatio ? 941 : 686" fetchpriority="high" decoding="async" class="w-full" :class="coverImageClass">
         </div>
 
         <WeightConverter v-if="route.params.slug === 'wheel-weight-conversion-chart'" class="mb-8" />
